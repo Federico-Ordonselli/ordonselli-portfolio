@@ -8,7 +8,7 @@ export const expertise = [
       it: [['Componenti e stato', 'React e TypeScript per organizzare interfacce, dati e interazioni. Runebog combina le pagine Next.js con un editor interattivo per mappe e incontri.'], ['Navigazione e contenuti', 'Next.js per pagine con URL dedicati e contenuti renderizzati sul server. In Vagabondando, i diari di viaggio bilingui arrivano da Sanity e le pagine statiche si rigenerano entro un minuto.'], ['Qualità delle interazioni', 'Layout responsive e verifiche automatiche. Matchday include test con Vitest e React Testing Library e flussi Cypress nel browser.']],
       en: [['Components and state', 'React and TypeScript to organise interfaces, data and interactions. Runebog combines Next.js pages with an interactive map and encounter editor.'], ['Navigation and content', 'Next.js for dedicated URLs and server-rendered content. Vagabondando serves bilingual travel stories from Sanity, with static pages regenerated within a minute.'], ['Interaction quality', 'Responsive layouts and automated checks. Matchday includes Vitest and React Testing Library tests, plus Cypress browser flows.']],
     },
-    projects: ['Runebog GM', 'Weirder', 'Matchday', 'Compagnia', 'Vagabondando'],
+    projects: ['Runebog GM', 'Weirder', 'Matchday', 'Famulus', 'Vagabondando'],
   },
   {
     slug: 'integrazioni', number: '02', tags: ['WordPress', 'Stripe', 'Sanity', 'Auth.js'],

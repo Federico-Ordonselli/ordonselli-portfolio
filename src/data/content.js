@@ -175,7 +175,7 @@ const RAW = {
         art: "manabikai",
       },
       {
-        title: "Compagnia",
+        title: "Famulus",
         desc: tr(
           "Scheda personaggio di D&D 5e in italiano per chi gioca la prima volta: non tira i dadi al posto tuo, ti spiega cosa tirare e da dove arriva ogni bonus, poi fa le somme. 38 armi e 339 incantesimi estratti e verificati dal PDF ufficiale SRD. Web app vanilla senza dipendenze, impacchettata per Android con Capacitor e in arrivo sul Play Store; 130 test automatici su logica, Chromium e WebKit, più 14 prove sull’app Android installata.",
           "A D&D 5e character sheet in Italian for first-time players: it doesn’t roll the dice for you, it explains what to roll and where every bonus comes from, then does the maths. 38 weapons and 339 spells extracted and verified from the official SRD PDF. A dependency-free vanilla web app packaged for Android with Capacitor and on its way to the Play Store; 130 automated tests across logic, Chromium and WebKit, plus 14 checks on the installed Android app."
@@ -183,7 +183,7 @@ const RAW = {
         tags: ["JavaScript", "Capacitor", "Android", "Playwright", "node:test"],
         color: "#F7971E",
         link: "#",
-        caseStudy: "/projects/compagnia",
+        caseStudy: "/projects/famulus",
         art: "compagnia",
       },
       {

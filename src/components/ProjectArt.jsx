@@ -3,7 +3,7 @@
 const SHOTS = {
   weirder: { src: '/projects/weirder/box-with-lid.webp', width: 1440, height: 860, bg: '#f4f4f2' },
   manpietro: { src: '/projects/manpietro/catalog-player.webp', width: 1440, height: 900, bg: '#0b0c0e' },
-  compagnia: { src: '/projects/compagnia/table.webp', width: 720, height: 1280, bg: '#e9e3d4', phone: true },
+  compagnia: { src: '/projects/famulus/table.webp', width: 720, height: 1280, bg: '#e9e3d4', phone: true },
   'do-sta': { src: '/projects/do-sta/item.webp', width: 720, height: 1218, bg: '#1b2a26', phone: true },
   manabikai: { src: '/projects/manabikai/home.webp', width: 1440, height: 900, bg: '#f9f0eb' },
 };

@@ -156,7 +156,7 @@ CONTENT = {
             },
         ],
         "more": [
-            "<b>Compagnia</b> — scheda di D&amp;D per principianti, app Android in JavaScript e Capacitor in arrivo su "
+            "<b>Famulus</b> — scheda di D&amp;D per principianti, app Android in JavaScript e Capacitor in arrivo su "
             "Google Play: spiega ogni tiro e fa le somme, con 339 incantesimi verificati dal PDF SRD e 130 test automatici.",
             "<b>Do sta?</b> — inventario di casa offline-first (Flutter, FastAPI, SQLite): sincronizzazione progettata da "
             "zero con operazioni idempotenti e conflitti risolti per campo; riconoscimento degli oggetti dalle foto con un "
@@ -288,7 +288,7 @@ CONTENT = {
             },
         ],
         "more": [
-            "<b>Compagnia</b> — beginner-friendly D&amp;D character sheet, an Android app in JavaScript and Capacitor heading "
+            "<b>Famulus</b> — beginner-friendly D&amp;D character sheet, an Android app in JavaScript and Capacitor heading "
             "to Google Play: explains every roll and does the maths, with 339 spells verified against the SRD and 130 automated tests.",
             "<b>Do sta?</b> — offline-first home inventory (Flutter, FastAPI, SQLite): sync designed from scratch with "
             "idempotent operations and per-field conflict resolution; recognises items from photos with a local vision model.",

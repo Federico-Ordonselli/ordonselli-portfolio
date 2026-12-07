@@ -933,7 +933,7 @@ export const caseStudies = [
       repo: 'https://github.com/Federico-Ordonselli/covershift',
     },
   },
-  // Weirder, Manpietro, Compagnia e Do sta? seguono le overview di progetto del
+  // Weirder, Manpietro, Famulus e Do sta? seguono le overview di progetto del
   // 18 novembre 2026 (~/progetti/overviews_1811). Schermate del 23 novembre 2026.
   {
     slug: 'weirder',
@@ -1039,20 +1039,20 @@ export const caseStudies = [
     demoNote: { it: 'Il codice è in un repository privato del progetto cliente.', en: 'The code is in a private client repository.' },
   },
   {
-    slug: 'compagnia',
-    title: 'Compagnia',
+    slug: 'famulus',
+    title: 'Famulus',
     art: 'compagnia',
     eyebrow: { it: 'APP ANDROID · JAVASCRIPT + CAPACITOR', en: 'ANDROID APP · JAVASCRIPT + CAPACITOR' },
-    headline: { it: 'I dadi restano veri. Le somme le fa lei.', en: 'The dice stay real. It does the maths.' },
+    headline: { it: 'I dadi restano veri. Le somme le fa lui.', en: 'The dice stay real. It does the maths.' },
     intro: {
-      it: 'Compagnia è una scheda personaggio digitale per Dungeons & Dragons 5e in italiano, pensata per chi gioca per la prima volta. Sostituisce scheda cartacea e appunti e spiega ogni tiro: quale dado, cosa aggiungere e da dove arriva il bonus. Non tira i dadi al posto tuo: scrivi il risultato e lei fa il totale.',
-      en: 'Compagnia is a digital character sheet for Dungeons & Dragons 5e in Italian, designed for first-time players. It replaces the paper sheet and notes and explains every roll: which die, what to add and where the bonus comes from. It doesn’t roll the dice for you: you type the result and it does the total.',
+      it: 'Famulus (in latino, l’aiutante del mago) è una scheda personaggio digitale per Dungeons & Dragons 5e in italiano, pensata per chi gioca per la prima volta. Sostituisce scheda cartacea e appunti e spiega ogni tiro: quale dado, cosa aggiungere e da dove arriva il bonus. Non tira i dadi al posto tuo: scrivi il risultato e lui fa il totale.',
+      en: 'Famulus (Latin for a wizard’s assistant) is a digital character sheet for Dungeons & Dragons 5e in Italian, designed for first-time players. It replaces the paper sheet and notes and explains every roll: which die, what to add and where the bonus comes from. It doesn’t roll the dice for you: you type the result and it does the total.',
     },
     facts: [
       { label: { it: 'Piattaforme', en: 'Platforms' }, value: { it: 'Web app offline · app Android (Capacitor 8)', en: 'Offline web app · Android app (Capacitor 8)' } },
       { label: { it: 'Stack', en: 'Stack' }, value: { it: 'HTML, CSS e JavaScript vanilla (ES modules) · zero dipendenze runtime · nessun build step', en: 'Vanilla HTML, CSS and JavaScript (ES modules) · zero runtime dependencies · no build step' } },
       { label: { it: 'Qualità', en: 'Quality' }, value: { it: '51 test di logica · 79 Playwright a 320/390/1280 px · WebKit in Docker · 14 prove sull’app Android', en: '51 logic tests · 79 Playwright tests at 320/390/1280 px · WebKit in Docker · 14 checks on the Android app' } },
-      { label: { it: 'Stato', en: 'Status' }, value: { it: 'Build release firmabile · pubblicazione su Google Play in preparazione', en: 'Signable release build · Google Play release in preparation' } },
+      { label: { it: 'Stato', en: 'Status' }, value: { it: 'Build release firmata · pubblicazione su Google Play in corso', en: 'Signed release build · Google Play release in progress' } },
     ],
     problem: {
       it: 'Alla prima partita di D&D la scheda cartacea è un muro di numeri: non si sa quale bonus usare, si sbagliano le somme e il tavolo aspetta. Le app esistenti spesso tirano i dadi al posto tuo, togliendo la parte più bella del gioco.',
@@ -1070,10 +1070,10 @@ export const caseStudies = [
     ],
     shotLayout: 'phones',
     screenshots: [
-      { src: '/projects/compagnia/table.webp', width: 720, height: 1280, alt: { it: 'Vista Tavolo di Lia Fogliargento, elfa maga di livello 3: CA, iniziativa, punti ferita, slot e i momenti Il mio turno, Fuori turno, Esplorazione, Riposo.', en: 'Table view for Lia Fogliargento, a level 3 elf wizard: AC, initiative, hit points, slots and the My turn, Off turn, Exploration and Rest modes.' }, caption: { it: 'Il tavolo, il mio turno', en: 'The table, my turn' } },
-      { src: '/projects/compagnia/roll-guide.webp', width: 720, height: 1280, alt: { it: 'Guida al tiro per il bastone ferrato: tira un d20, aggiungi +1 (Forza -1, competenza +2), con 15 sul dado il totale è 16.', en: 'Roll guide for the quarterstaff: roll a d20, add +1 (Strength -1, proficiency +2); with 15 on the die the total is 16.' }, caption: { it: 'Guida al tiro', en: 'Roll guide' } },
-      { src: '/projects/compagnia/spells.webp', width: 720, height: 1280, alt: { it: 'Sezione Magie: attacco magico +5, CD 13, slot rimasti e il trucchetto Dardo di fuoco pronto da lanciare.', en: 'Spells section: spell attack +5, DC 13, remaining slots and the Fire Bolt cantrip ready to cast.' }, caption: { it: 'Magie e slot', en: 'Spells and slots' } },
-      { src: '/projects/compagnia/dark-theme.webp', width: 720, height: 1280, alt: { it: 'Vista Fuori turno in tema scuro con i controlli per danni e cure.', en: 'Off-turn view in the dark theme with damage and healing controls.' }, caption: { it: 'Fuori turno, tema scuro', en: 'Off turn, dark theme' } },
+      { src: '/projects/famulus/table.webp', width: 720, height: 1280, alt: { it: 'Vista Tavolo di Lia Fogliargento, elfa maga di livello 3: CA, iniziativa, punti ferita, slot e i momenti Il mio turno, Fuori turno, Esplorazione, Riposo.', en: 'Table view for Lia Fogliargento, a level 3 elf wizard: AC, initiative, hit points, slots and the My turn, Off turn, Exploration and Rest modes.' }, caption: { it: 'Il tavolo, il mio turno', en: 'The table, my turn' } },
+      { src: '/projects/famulus/roll-guide.webp', width: 720, height: 1280, alt: { it: 'Guida al tiro per il bastone ferrato: tira un d20, aggiungi +1 (Forza -1, competenza +2), con 15 sul dado il totale è 16.', en: 'Roll guide for the quarterstaff: roll a d20, add +1 (Strength -1, proficiency +2); with 15 on the die the total is 16.' }, caption: { it: 'Guida al tiro', en: 'Roll guide' } },
+      { src: '/projects/famulus/spells.webp', width: 720, height: 1280, alt: { it: 'Sezione Magie: attacco magico +5, CD 13, slot rimasti e il trucchetto Dardo di fuoco pronto da lanciare.', en: 'Spells section: spell attack +5, DC 13, remaining slots and the Fire Bolt cantrip ready to cast.' }, caption: { it: 'Magie e slot', en: 'Spells and slots' } },
+      { src: '/projects/famulus/dark-theme.webp', width: 720, height: 1280, alt: { it: 'Vista Fuori turno in tema scuro con i controlli per danni e cure.', en: 'Off-turn view in the dark theme with damage and healing controls.' }, caption: { it: 'Fuori turno, tema scuro', en: 'Off turn, dark theme' } },
     ],
     screenshotNote: {
       it: 'Schermate dell’app Android preparate per la scheda del Play Store. Il personaggio è d’esempio.',
