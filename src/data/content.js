@@ -27,7 +27,6 @@ const RAW = {
   email: "fede.ordons@gmail.com",
   github: "https://github.com/Federico-Ordonselli",
   linkedin: "https://www.linkedin.com/in/federico-ordonselli-aa7363226/",
-  cv: tr("/cv/Ordonselli_CV_IT.pdf", "/cv/Ordonselli_CV_EN.pdf"),
 
   projects: {
     data: [
@@ -552,7 +551,6 @@ const RAW = {
       about: tr("Chi sono", "About"),
     },
     footerSuffix: tr("Roma, Italia", "Rome, Italy"),
-    downloadCv: tr("Scarica CV", "Download CV"),
     projectsPage: {
       subtitle: tr("Portfolio", "Portfolio"),
       title: tr("Progetti", "Projects"),

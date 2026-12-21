@@ -36,7 +36,7 @@ export default function SiteShell({ initialLang: lang, children }) {
       <footer className="site-footer wrap">
         <Link href="/" className="footer-name">Federico Ordonselli<span>✳</span></Link>
         <span>{data.location} · {new Date().getFullYear()}</span>
-        <div>{services.map(item => <Link key={item.slug} href={`/${item.slug}`}>{item.navLabel[lang]}</Link>)}<a href={data.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={data.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={data.cv} target="_blank" rel="noreferrer">CV ↓</a></div>
+        <div>{services.map(item => <Link key={item.slug} href={`/${item.slug}`}>{item.navLabel[lang]}</Link>)}<a href={data.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={data.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
       </footer>
     </div>
   </LanguageContext.Provider>;

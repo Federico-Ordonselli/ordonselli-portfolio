@@ -184,7 +184,6 @@ body { margin: 0; }
 .site-navigation > a { font-size: 14px; }
 .mono, .project-category, .project-art-note, .hero-footnote, .lab-live, .lab-hint { font-size: 12px; }
 .hero-description { font-size: 16px; }
-.hero-cv { margin-top: 18px; min-height: 44px; font-size: 14px; }
 .hero-footnote { margin-top: 12px; }
 .hero-actions .text-link, .cta { font-size: 14px; }
 .project-info p { font-size: 15px; }

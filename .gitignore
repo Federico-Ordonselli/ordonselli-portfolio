@@ -33,5 +33,6 @@ test-results/
 *.sln
 *.sw?
 
-# Foto del CV: resta solo in locale (è già dentro i PDF pubblici)
+# CV: foto e PDF generati restano solo in locale
 scripts/cv/assets/photo.jpg
+scripts/cv/out/

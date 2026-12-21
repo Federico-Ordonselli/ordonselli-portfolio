@@ -354,7 +354,7 @@ export const appCaseStudies = [
       'This portfolio brings together my projects, skills and certifications, in Italian and English. Each project has its own page with real screenshots, technical decisions and limits.',
     ),
     facts: [
-      fact(t('Contenuti', 'Content'), t('Progetti, competenze, servizi, certificazioni e CV', 'Projects, skills, services, certifications and CV')),
+      fact(t('Contenuti', 'Content'), t('Progetti, competenze, servizi e certificazioni', 'Projects, skills, services and certifications')),
       fact(t('Stack', 'Stack'), t('Next.js 16 · React 19 · JavaScript · CSS scritto a mano · Vercel', 'Next.js 16 · React 19 · JavaScript · hand-written CSS · Vercel')),
       fact(t('Test', 'Tests'), t('Playwright su desktop e telefono', 'Playwright on desktop and mobile')),
       fact(t('Stato', 'Status'), t('Online dal 2026 e aggiornato con i progetti', 'Live since 2026 and updated with the projects')),

@@ -51,7 +51,8 @@ selettore weekend/spedizione e dettagli espandibili). La larghezza può essere
 ridotta con il controllo dell’anteprima compatta; il pulsante per
 scegliere lo stile mantiene lo stato soltanto durante la visita alla pagina.
 La selezione dello stile è esplicitamente temporanea: si azzera lasciando o ricaricando la pagina.
-Il toolkit segue i progetti selezionati e il CV è disponibile anche nell’introduzione.
+Il toolkit segue i progetti selezionati. I CV non sono scaricabili dal sito: `scripts/cv/build_cv.py`
+li genera in `scripts/cv/out/`, cartella esclusa da git.
 Titoli, descrizioni e locale social seguono la lingua selezionata.
 Il contatto apre il programma email dell’utente tramite `mailto:`.
 

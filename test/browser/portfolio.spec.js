@@ -60,7 +60,13 @@ test('existing project cards, certificates and downloads survive migration', asy
   await expect(page.locator('iframe[title="CompTIA Security+ (ce)"]')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.locator('iframe')).toHaveCount(0);
-  for (const path of ['/cv/Ordonselli_CV_IT.pdf', '/cv/Ordonselli_CV_EN.pdf', '/certs/comptia-security-plus.pdf']) {
+  // I CV non si scaricano dal sito: niente link e niente file.
+  for (const path of ['/', '/en', '/en/about']) {
+    await page.goto(path);
+    await expect(page.locator('a[href*="/cv/"]')).toHaveCount(0);
+  }
+  for (const path of ['/cv/Ordonselli_CV_IT.pdf', '/cv/Ordonselli_CV_EN.pdf']) expect((await request.get(path)).status()).toBe(404);
+  for (const path of ['/certs/comptia-security-plus.pdf']) {
     const response = await request.get(path);
     expect(response.status()).toBe(200);
     expect(response.headers()['content-type']).toContain('application/pdf');

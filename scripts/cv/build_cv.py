@@ -1,7 +1,7 @@
-"""Genera i CV pubblici in public/cv/ (IT e EN) con ReportLab.
+"""Genera i CV in scripts/cv/out/ (IT e EN) con ReportLab.
 
 Uso (dalla radice del repo):
-    uv run --with reportlab scripts/cv/build_cv.py            # scrive public/cv/
+    uv run --with reportlab scripts/cv/build_cv.py            # scrive scripts/cv/out/
     uv run --with reportlab scripts/cv/build_cv.py --out DIR  # scrive altrove
 
 I testi stanno in CONTENT, la grafica in build(). I CV pubblici NON contengono
@@ -439,7 +439,7 @@ def build(lang, out_dir):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=str(ROOT / "public" / "cv"))
+    ap.add_argument("--out", default=str(ROOT / "scripts" / "cv" / "out"))
     args = ap.parse_args()
     for lang in CONTENT:
         print(build(lang, args.out))
