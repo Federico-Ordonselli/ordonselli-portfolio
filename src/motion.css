@@ -30,17 +30,6 @@
     .cta:hover > span,
     .nav-contact:hover > span { transform: translate(3px, -3px); }
     .style-choices button:hover .style-dot { transform: scale(1.35); }
-    .featured-project:hover .match-bars i {
-      transform-origin: bottom;
-      animation: chart-grow 550ms cubic-bezier(.22, 1, .36, 1) backwards;
-    }
-    .featured-project:hover .match-bars i:nth-child(2n) { animation-delay: 70ms; }
-    .featured-project:hover .match-bars i:nth-child(3n) { animation-delay: 130ms; }
-    .featured-project:hover .rune-map path[stroke-dasharray] { animation: map-route 1s ease-out; }
-    .mountains span { transition: translate 700ms cubic-bezier(.22, 1, .36, 1); }
-    .featured-project:hover .mountains span:nth-child(1) { translate: -7px -4px; }
-    .featured-project:hover .mountains span:nth-child(2) { translate: 5px -3px; }
-    .featured-project:hover .mountains span:nth-child(3) { translate: -3px -8px; }
   }
 }
 
@@ -67,14 +56,6 @@
 @keyframes check-pop {
   from { transform: scale(.4) rotate(-15deg); }
   to { transform: scale(1) rotate(0); }
-}
-@keyframes chart-grow {
-  from { transform: scaleY(.65); }
-  to { transform: scaleY(1); }
-}
-@keyframes map-route {
-  from { stroke-dashoffset: 33; }
-  to { stroke-dashoffset: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -11,6 +11,8 @@ export async function generateMetadata({ params }) {
 }
 export default async function Page({ params }) {
   const { slug } = await params;
-  if (!getCaseStudy(slug)) notFound();
-  return <CaseStudyPage slug={slug} />;
+  // Si passa solo il progetto richiesto: il browser non scarica i testi degli altri.
+  const item = getCaseStudy(slug);
+  if (!item) notFound();
+  return <CaseStudyPage item={item} />;
 }

@@ -40,6 +40,7 @@ const RAW = {
         tags: ["Python", "Pandas", "Power BI", "DAX"],
         color: "#6C63FF",
         link: "https://github.com/Federico-Ordonselli/ntsb-aviation-safety-analysis",
+        caseStudy: "/projects/ntsb-aviation-safety",
       },
       {
         title: "Customer Churn Analysis",
@@ -50,16 +51,7 @@ const RAW = {
         tags: ["Python", "Pandas", "Tableau"],
         color: "#FF6584",
         link: "https://github.com/Federico-Ordonselli/telco-churn-analysis",
-      },
-      {
-        title: "Azure Data Pipeline",
-        desc: tr(
-          "Pipeline ETL in Python per leggere CSV da Azure Data Lake, normalizzare le colonne e caricare i dati in Azure SQL. Il repository include la configurazione dell’infrastruttura con Terraform.",
-          "A Python ETL pipeline that reads CSV files from Azure Data Lake, normalises columns and loads data into Azure SQL. The repository includes Terraform infrastructure configuration."
-        ),
-        tags: ["Python", "Pandas", "Azure SQL", "ADLS Gen2", "Terraform"],
-        color: "#43B89C",
-        link: "#",
+        caseStudy: "/projects/customer-churn",
       },
       {
         title: "SQL Northwind Analysis",
@@ -70,6 +62,7 @@ const RAW = {
         tags: ["SQL", "SQLite", "Python", "Pandas", "Matplotlib"],
         color: "#F7971E",
         link: "https://github.com/Federico-Ordonselli/sql-northwind-analysis",
+        caseStudy: "/projects/sql-northwind",
       },
       {
         title: "E-commerce Sales Analysis",
@@ -80,6 +73,7 @@ const RAW = {
         tags: ["Python", "Pandas", "Matplotlib", "Seaborn"],
         color: "#6C63FF",
         link: "https://github.com/Federico-Ordonselli/ecommerce-sales-analysis",
+        caseStudy: "/projects/ecommerce-sales",
       },
     ],
     web: [
@@ -93,7 +87,6 @@ const RAW = {
         color: "#7560b5",
         link: "https://federico-ordonselli.github.io/aerides/",
         caseStudy: "/projects/aerides",
-        art: "aerides",
       },
       {
         title: "Runebog GM",
@@ -116,7 +109,6 @@ const RAW = {
         color: "#6C63FF",
         link: "https://weirder.vercel.app",
         caseStudy: "/projects/weirder",
-        art: "weirder",
       },
       {
         title: "Matchday",
@@ -132,13 +124,35 @@ const RAW = {
       {
         title: "Covershift",
         desc: tr(
-          "Piattaforma multi-tenant per pianificare i turni e scambiarli tra colleghi, con approvazione del manager e controllo delle certificazioni. Monorepo TypeScript con API NestJS, web app React e contratti Zod condivisi; l’accesso ai dati è affidato alla Row Level Security di Postgres su Supabase. Oltre 380 test, con e2e Playwright e controlli di accessibilità.",
-          "A multi-tenant platform for scheduling shifts and swapping them between colleagues, with manager approval and certification checks. A TypeScript monorepo with a NestJS API, a React web app and shared Zod contracts; data access is enforced by Postgres Row Level Security on Supabase. Over 380 tests, including Playwright e2e and accessibility checks."
+          "Piattaforma multi-tenant per pianificare i turni e scambiarli tra colleghi, con approvazione del manager e controllo delle certificazioni. Monorepo TypeScript con API NestJS, web app React e contratti Zod condivisi; l’accesso ai dati è affidato alla Row Level Security di Postgres su Supabase. Circa 390 test, con e2e Playwright e controlli di accessibilità.",
+          "A multi-tenant platform for scheduling shifts and swapping them between colleagues, with manager approval and certification checks. A TypeScript monorepo with a NestJS API, a React web app and shared Zod contracts; data access is enforced by Postgres Row Level Security on Supabase. About 390 tests, including Playwright e2e and accessibility checks."
         ),
         tags: ["NestJS", "React", "TypeScript", "Supabase", "PostgreSQL", "Playwright"],
         color: "#43B89C",
         link: "https://github.com/Federico-Ordonselli/covershift",
         caseStudy: "/projects/covershift",
+      },
+      {
+        title: "Attestia",
+        desc: tr(
+          "Registro della formazione obbligatoria per un’azienda: scadenze degli attestati, storico di ogni dipendente e import XML con anteprima. API .NET 10 su SQL Server, back-office Angular e un portale in ASP classic, con un solo login SAML. 209 test xUnit su un database reale. Dati di esempio.",
+          "A company’s mandatory training register: certificate deadlines, each employee’s history and XML imports with a preview. A .NET 10 API on SQL Server, an Angular back office and a classic ASP portal behind a single SAML login. 209 xUnit tests on a real database. Sample data."
+        ),
+        tags: [".NET", "Angular", "SQL Server", "Dapper", "SAML 2.0", "Playwright"],
+        color: "#354de7",
+        link: "https://github.com/Federico-Ordonselli/attestia",
+        caseStudy: "/projects/attestia",
+      },
+      {
+        title: "LivePoll",
+        desc: tr(
+          "Sondaggi in tempo reale: condividi un link e i risultati si aggiornano su ogni schermo aperto. I voti simultanei restano esatti grazie a un indice unico e a incrementi atomici su MongoDB. API AdonisJS, sito React con Redux Toolkit e aggiornamenti via Socket.io.",
+          "Real-time polls: share a link and results update on every open screen. Simultaneous votes stay exact thanks to a unique index and atomic increments in MongoDB. An AdonisJS API, a React site with Redux Toolkit and updates over Socket.io."
+        ),
+        tags: ["AdonisJS", "MongoDB", "Socket.io", "React", "Redux Toolkit", "Docker"],
+        color: "#6C63FF",
+        link: "https://github.com/Federico-Ordonselli/livepoll",
+        caseStudy: "/projects/livepoll",
       },
       {
         title: "Vagabondando",
@@ -159,9 +173,8 @@ const RAW = {
         ),
         tags: ["Next.js", "TypeScript", "Sanity", "Zustand", "wavesurfer.js", "Tailwind CSS"],
         color: "#FF6584",
-        link: "https://manpietro.vercel.app",
+        link: "https://manpietro.com",
         caseStudy: "/projects/manpietro",
-        art: "manpietro",
       },
       {
         title: "Manabikai",
@@ -172,19 +185,40 @@ const RAW = {
         tags: ["Astro", "Sanity", "GROQ", "Vercel"],
         color: "#43B89C",
         link: "https://irenemoscapedagogista.vercel.app",
-        art: "manabikai",
+        caseStudy: "/projects/manabikai",
       },
       {
         title: "Famulus",
         desc: tr(
-          "Scheda personaggio di D&D 5e in italiano per chi gioca la prima volta: non tira i dadi al posto tuo, ti spiega cosa tirare e da dove arriva ogni bonus, poi fa le somme. 38 armi e 339 incantesimi estratti e verificati dal PDF ufficiale SRD. Web app vanilla senza dipendenze, impacchettata per Android con Capacitor e in arrivo sul Play Store; 130 test automatici su logica, Chromium e WebKit, più 14 prove sull’app Android installata.",
-          "A D&D 5e character sheet in Italian for first-time players: it doesn’t roll the dice for you, it explains what to roll and where every bonus comes from, then does the maths. 38 weapons and 339 spells extracted and verified from the official SRD PDF. A dependency-free vanilla web app packaged for Android with Capacitor and on its way to the Play Store; 130 automated tests across logic, Chromium and WebKit, plus 14 checks on the installed Android app."
+          "Scheda personaggio di D&D 5e in italiano per chi gioca la prima volta: non tira i dadi al posto tuo, ti spiega cosa tirare e da dove arriva ogni bonus, poi fa le somme. 38 armi e 339 incantesimi estratti e verificati dal PDF ufficiale SRD. Web app vanilla senza dipendenze, impacchettata per Android con Capacitor e inviata al test chiuso del Play Store; oltre 200 test automatici su logica, Chromium e WebKit, più 14 prove sull’app Android installata.",
+          "A D&D 5e character sheet in Italian for first-time players: it doesn’t roll the dice for you, it explains what to roll and where every bonus comes from, then does the maths. 38 weapons and 339 spells extracted and verified from the official SRD PDF. A dependency-free vanilla web app packaged for Android with Capacitor and submitted for closed testing on the Play Store; over 200 automated tests across logic, Chromium and WebKit, plus 14 checks on the installed Android app."
         ),
         tags: ["JavaScript", "Capacitor", "Android", "Playwright", "node:test"],
         color: "#F7971E",
         link: "#",
         caseStudy: "/projects/famulus",
-        art: "compagnia",
+      },
+      {
+        title: "Chi porta?",
+        desc: tr(
+          "App per organizzare cene tra amici: inviti con codice, risposte e lista di cosa portare, aggiornata in tempo reale. Se due persone prendono lo stesso elemento, ne vince una sola. Flutter e Firebase, con le regole di sicurezza coperte da test. Provata sugli emulatori, non ancora pubblicata.",
+          "An app for organising dinners with friends: invitation codes, replies and a list of what to bring, updated in real time. If two people claim the same item, only one wins. Flutter and Firebase, with tested security rules. Tried on emulators, not yet published."
+        ),
+        tags: ["Flutter", "Firebase", "Firestore", "TypeScript", "Riverpod"],
+        color: "#F7971E",
+        link: "#",
+        caseStudy: "/projects/chi-porta",
+      },
+      {
+        title: "GymCard",
+        desc: tr(
+          "App per la palestra con catalogo di esercizi, schede personali, timer di recupero e storico. Funziona senza rete e senza account: se l’app si chiude a metà allenamento, riprende da dove eri. Flutter, Bloc e notifiche native su Android.",
+          "A gym app with an exercise catalogue, personal plans, a rest timer and a history. It works offline and without an account: if the app closes mid-workout, it picks up where you left off. Flutter, Bloc and native Android notifications."
+        ),
+        tags: ["Flutter", "Bloc", "Hive", "REST API", "Android"],
+        color: "#43B89C",
+        link: "#",
+        caseStudy: "/projects/gymcard",
       },
       {
         title: "qrinventory",
@@ -195,12 +229,13 @@ const RAW = {
         tags: ["FastAPI", "SQLModel", "SQLite", "Docker", "Caddy", "pytest"],
         color: "#6C63FF",
         link: "#",
+        caseStudy: "/projects/qrinventory",
       },
       {
         title: "StudyBuddy v2",
         desc: tr(
-          "Tutor di studio AI che gira tutto in locale: ogni corso online scaricato diventa un tutor socratico che cita il minuto esatto del video. Ricerca ibrida (sqlite-vec + BM25, fusione RRF, cross-encoder su GPU), quiz valutati da un LLM, ripasso SM-2, mappe concettuali esplorabili e set di eval per misurare i prompt. In uso quotidiano.",
-          "A local-first AI study tutor: every downloaded online course becomes a Socratic tutor that cites the exact minute of the video. Hybrid retrieval (sqlite-vec + BM25, RRF fusion, GPU cross-encoder), LLM-graded quizzes, SM-2 review, explorable concept maps and eval sets to measure prompts. In daily use."
+          "Tutor di studio AI che gira tutto in locale: ogni corso online scaricato diventa un tutor socratico che cita il minuto esatto del video. Ricerca ibrida (sqlite-vec + BM25, fusione RRF, cross-encoder su GPU), quiz valutati da un LLM, ripasso con FSRS, mappe concettuali esplorabili e set di eval per misurare i prompt. In uso quotidiano.",
+          "A local-first AI study tutor: every downloaded online course becomes a Socratic tutor that cites the exact minute of the video. Hybrid retrieval (sqlite-vec + BM25, RRF fusion, GPU cross-encoder), LLM-graded quizzes, FSRS review, explorable concept maps and eval sets to measure prompts. In daily use."
         ),
         tags: ["Next.js", "TypeScript", "RAG", "SQLite", "Ollama", "Transformers.js"],
         color: "#FF6584",
@@ -216,6 +251,7 @@ const RAW = {
         tags: ["Next.js", "React", "CSP", "Playwright", "Vercel"],
         color: "#6C63FF",
         link: "https://github.com/Federico-Ordonselli/ordonselli-portfolio",
+        caseStudy: "/projects/ordonselli-info",
       },
     ],
     cyber: [
@@ -229,17 +265,17 @@ const RAW = {
         color: "#43B89C",
         link: "#",
         caseStudy: "/projects/do-sta",
-        art: "do-sta",
       },
       {
-        title: "StudyBuddy",
+        title: "Time to Fight",
         desc: tr(
-          "Assistente di studio locale che trasforma documenti, audio e video in riassunti, flashcard e quiz. Permette di fare domande sui materiali con riferimenti alle fonti e di ripassare con ripetizione dilazionata.",
-          "A local study assistant that turns documents, audio and video into summaries, flashcards and quizzes. Supports questions about the material with source references, plus spaced repetition for review."
+          "Picchiaduro locale in una palestra d’arrampicata, da 1 a 4 giocatori: si combatte appesi alla parete gestendo stamina, corda e magnesite. La simulazione a numeri interi rende ogni partita rivedibile passo per passo. Godot 4.7, 480 test automatici.",
+          "A local fighting game in a climbing gym for 1 to 4 players: you fight hanging from the wall while managing stamina, rope and chalk. An integer-only simulation means every match can be replayed step by step. Godot 4.7, 480 automated tests."
         ),
-        tags: ["Python", "Streamlit", "Ollama", "ChromaDB", "Whisper"],
-        color: "#F7971E",
-        link: "https://github.com/Federico-Ordonselli/studybuddy",
+        tags: ["Godot", "GDScript", "Blender", "Python"],
+        color: "#FF6584",
+        link: "#",
+        caseStudy: "/projects/time-to-fight",
       },
       {
         title: "Full Studio",
@@ -250,6 +286,29 @@ const RAW = {
         tags: ["React", "TypeScript", "Vite", "Shiki", "Python", "TTS", "Playwright"],
         color: "#43B89C",
         link: "#",
+        caseStudy: "/projects/full-studio",
+      },
+      {
+        title: "AI Lecture Studio",
+        desc: tr(
+          "Prototipo locale che trasforma documenti e appunti in videolezioni narrate. Ogni scena resta collegata alla fonte e un report mostra quali concetti sono coperti e quali no. Modelli AI e voce lavorano sul mio computer. Sviluppato in due giorni con Codex.",
+          "A local prototype that turns documents and notes into narrated video lessons. Each scene stays linked to its source and a report shows which concepts are covered and which aren’t. AI models and voice run on my own computer. Built in two days with Codex."
+        ),
+        tags: ["Python", "FastAPI", "Ollama", "React", "Remotion", "FFmpeg"],
+        color: "#43B89C",
+        link: "#",
+        caseStudy: "/projects/ai-lecture-studio",
+      },
+      {
+        title: "Blueberry",
+        desc: tr(
+          "Fork personale di Strawberry Music Player con un’interfaccia riprogettata: album, artisti e playlist, coda con priorità e due temi dai contrasti verificati. Motore audio e libreria restano quelli del progetto originale. C++ e Qt 6, non distribuito.",
+          "A personal fork of Strawberry Music Player with a redesigned interface: albums, artists and playlists, a queue with priorities and two themes with checked contrast. The audio engine and library remain the original project’s. C++ and Qt 6, not distributed."
+        ),
+        tags: ["C++", "Qt 6", "CMake", "SQLite", "Python"],
+        color: "#6C63FF",
+        link: "#",
+        caseStudy: "/projects/blueberry",
       },
       {
         title: "Diario KH",
@@ -260,6 +319,7 @@ const RAW = {
         tags: ["Flutter", "Dart", "Material 3", "React"],
         color: "#6C63FF",
         link: "#",
+        caseStudy: "/projects/diario-kh",
       },
       {
         title: "PokéHome Organizer",
@@ -270,26 +330,7 @@ const RAW = {
         tags: ["Tauri", "React", "TypeScript", "Tailwind CSS", "PokéAPI"],
         color: "#FF6584",
         link: "#",
-      },
-      {
-        title: "D&D Transcription App",
-        desc: tr(
-          "Trascrizione delle sessioni di D&D con faster-whisper e pyannote.audio, con riconoscimento dei parlanti e distinzione tra dialoghi dei personaggi e conversazioni dei giocatori.",
-          "D&D session transcription using faster-whisper and pyannote.audio, with speaker identification and a distinction between character dialogue and player conversation."
-        ),
-        tags: ["Python", "Whisper", "NLP", "Speaker Diarization"],
-        color: "#F7971E",
-        link: "#",
-      },
-      {
-        title: "Sub Tracker",
-        desc: tr(
-          "Applicazione desktop per tenere traccia degli abbonamenti, realizzata con PyQt6 e SQLite e integrata con systemd su Linux.",
-          "A desktop app for tracking subscriptions, built with PyQt6 and SQLite and integrated with systemd on Linux."
-        ),
-        tags: ["PyQt6", "SQLite", "Linux", "systemd"],
-        color: "#6C63FF",
-        link: "#",
+        caseStudy: "/projects/pokehome-organizer",
       },
       {
         title: "Security Log Analysis",
@@ -300,6 +341,7 @@ const RAW = {
         tags: ["Python", "Pandas", "Matplotlib", "Security"],
         color: "#FF6584",
         link: "https://github.com/Federico-Ordonselli/security-log-analysis",
+        caseStudy: "/projects/security-log-analysis",
       },
     ],
   },
@@ -515,8 +557,8 @@ const RAW = {
       subtitle: tr("Portfolio", "Portfolio"),
       title: tr("Progetti", "Projects"),
       data: tr("Analisi dei dati", "Data analysis"),
-      web: tr("Applicazioni web", "Web applications"),
-      cyber: tr("Strumenti e sicurezza", "Tools & security"),
+      web: tr("Applicazioni web e mobile", "Web applications"),
+      cyber: tr("Strumenti, giochi e sicurezza", "Tools & security"),
     },
     certsPage: {
       subtitle: tr("Formazione", "Education"),

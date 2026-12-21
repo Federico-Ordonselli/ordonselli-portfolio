@@ -158,6 +158,30 @@ test('Matchday case study is linked from the homepage and project card', async (
   expect(errors).toEqual([]);
 });
 
+test('every project has its own page with a real preview and working screenshots', async ({ page, request }) => {
+  test.setTimeout(120_000);
+  const projects = Object.values(getContent('en').projects).flat();
+  await page.goto('/en/projects');
+  await expect(page.locator('.card .project-art img')).toHaveCount(projects.length);
+  for (const project of projects) {
+    expect(project.caseStudy, project.title).toMatch(/^\/projects\/[a-z0-9-]+$/);
+    expect((await request.get(project.caseStudy)).status(), project.title).toBe(200);
+    await page.goto('/en' + project.caseStudy);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(project.title);
+    const broken = await page.locator('.case-study img').evaluateAll(async images => {
+      images.forEach(img => { img.loading = 'eager'; });
+      const checked = await Promise.all(images.map(async img => {
+        const loaded = await img.decode().then(() => true, () => false);
+        const ratio = Math.abs(img.naturalWidth / img.naturalHeight - img.getAttribute('width') / img.getAttribute('height'));
+        return loaded && ratio < 0.02 ? null : img.getAttribute('src');
+      }));
+      return checked.filter(Boolean);
+    });
+    expect(broken, project.title).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), project.title).toBe(true);
+  }
+});
+
 test('Covershift case study shows its screenshots and links to the code', async ({ page }) => {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));

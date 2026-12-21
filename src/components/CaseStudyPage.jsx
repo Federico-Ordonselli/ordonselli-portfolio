@@ -2,13 +2,11 @@
 import Link from './LocalLink';
 import { useLanguage } from './SiteShell';
 import ProjectArt from './ProjectArt';
-import { getCaseStudy } from '../data/caseStudies';
 import { getContent } from '../data/content';
 
-export default function CaseStudyPage({ slug }) {
+export default function CaseStudyPage({ item }) {
   const { lang } = useLanguage();
   const en = lang === 'en';
-  const item = getCaseStudy(slug);
   const data = getContent(lang);
   const { repo, demo } = item.links;
   return <article className="case-study wrap">
@@ -19,12 +17,13 @@ export default function CaseStudyPage({ slug }) {
         <h1>{item.title}<em>{item.headline[lang]}</em></h1>
         <p className="detail-intro">{item.intro[lang]}</p>
         <div className="case-links">
-          {demo && <a className="cta cta-dark" href={demo} target="_blank" rel="noopener noreferrer">{en ? 'Open the demo' : 'Apri la demo'} ↗</a>}
+          {demo && <a className="cta cta-dark" href={demo} target="_blank" rel="noopener noreferrer">{item.demoLabel?.[lang] ?? (en ? 'Open the demo' : 'Apri la demo')} ↗</a>}
           {repo && <a className={demo ? 'text-link' : 'cta cta-dark'} href={repo} target="_blank" rel="noopener noreferrer">{en ? 'Source code on' : 'Codice su'} {repo.includes('github.com') ? 'GitHub' : 'GitLab'} ↗</a>}
         </div>
         {demo && item.demoNote && <p className="case-note">{item.demoNote[lang]}</p>}
+        {item.codeNote && <p className="case-note">{item.codeNote[lang]}</p>}
       </div>
-      <ProjectArt kind={item.art} />
+      <ProjectArt slug={item.slug} />
     </header>
 
     <dl className="case-facts">{item.facts.map(fact => <div key={fact.label.en}><dt className="mono">{fact.label[lang]}</dt><dd>{fact.value[lang]}</dd></div>)}</dl>

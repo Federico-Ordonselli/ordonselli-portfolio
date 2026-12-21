@@ -10,11 +10,15 @@
 // aggiornati al 26 ottobre. Covershift segue l'overview di progetto del 26 ottobre
 // 2026 (docs/SCHEDA-PROGETTO-COVERSHIFT.md), verificata su README e report di fase 2.
 // Aerides: overviews/OVERVIEW_aerides.md (27 ottobre 2026).
+// Tutte le pagine sono state riallineate il 21 dicembre 2026 alle overview dei progetti.
+// Gli altri progetti sono in caseStudiesApps.js e caseStudiesData.js.
+import { appCaseStudies } from './caseStudiesApps.js';
+import { dataCaseStudies } from './caseStudiesData.js';
+
 export const caseStudies = [
   {
     "slug": "aerides",
     "title": "Aerides",
-    "art": "aerides",
     "eyebrow": {
       "it": "FULL STACK · JAVA + ANGULAR",
       "en": "FULL STACK · JAVA + ANGULAR"
@@ -249,8 +253,7 @@ export const caseStudies = [
   {
     slug: 'runebog-gm',
     title: 'Runebog GM',
-    art: 'runebog',
-    eyebrow: { it: 'WEB APP · NEXT.JS + JAVASCRIPT VANILLA · v0.2.10', en: 'WEB APP · NEXT.JS + VANILLA JAVASCRIPT · v0.2.10' },
+    eyebrow: { it: 'WEB APP · NEXT.JS + JAVASCRIPT VANILLA · v0.2.11', en: 'WEB APP · NEXT.JS + VANILLA JAVASCRIPT · v0.2.11' },
     headline: { it: 'Un intero mondo, organizzato in una web app.', en: 'An entire world, organised in a web app.' },
     intro: {
       it: 'Runebog GM è uno strumento per chi guida partite di giochi di ruolo da tavolo. È nato per una one-shot di compleanno ed è cresciuto fino a diventare un’applicazione completa: mappe annidabili dal mondo alla singola stanza, regole e bestiario D&D 5e in italiano, un tavolo condiviso con i giocatori e un’app portable per Windows. È un progetto personale AI-assisted: l’ho progettato e rilasciato io, con il codice scritto insieme a Claude Code.',
@@ -258,7 +261,7 @@ export const caseStudies = [
     },
     facts: [
       { label: { it: 'Ruolo', en: 'Role' }, value: { it: 'Progetto personale AI-assisted: progettazione, revisione e rilascio', en: 'Personal AI-assisted project: design, review and release' } },
-      { label: { it: 'Stack', en: 'Stack' }, value: { it: 'Next.js 15 · React 19 · TypeScript · Auth.js · PostgreSQL (Neon) · Drizzle · editor in JavaScript vanilla · Electron', en: 'Next.js 15 · React 19 · TypeScript · Auth.js · PostgreSQL (Neon) · Drizzle · vanilla JavaScript editor · Electron' } },
+      { label: { it: 'Stack', en: 'Stack' }, value: { it: 'Next.js 16 · React 19 · TypeScript · Auth.js · PostgreSQL (Neon) · Drizzle · editor in JavaScript vanilla · Electron', en: 'Next.js 16 · React 19 · TypeScript · Auth.js · PostgreSQL (Neon) · Drizzle · vanilla JavaScript editor · Electron' } },
       { label: { it: 'Qualità', en: 'Quality' }, value: { it: 'Oltre 200 test con node:test · GitHub Actions: tipi, test e build', en: 'Over 200 tests with node:test · GitHub Actions: types, tests and build' } },
       { label: { it: 'Stato', en: 'Status' }, value: { it: 'Online su runebog.app · gratuito · sorgente pubblico con licenza non commerciale', en: 'Live at runebog.app · free · public source under a non-commercial licence' } },
     ],
@@ -384,7 +387,6 @@ export const caseStudies = [
   {
     slug: 'matchday',
     title: 'Matchday',
-    art: 'matchday',
     eyebrow: { it: 'FULL STACK · DEMO TECNICA · v1.0.0', en: 'FULL STACK · TECHNICAL DEMO · v1.0.0' },
     headline: { it: 'Scommesse simulate, dati calcistici reali.', en: 'Simulated betting, real football data.' },
     intro: {
@@ -430,8 +432,8 @@ export const caseStudies = [
       {
         title: { it: 'Schedina e limite settimanale', en: 'Bet slip and weekly limit' },
         text: {
-          it: 'Selezioni, quota totale, vincita potenziale e un limite settimanale in crediti fittizi. All’invio l’API ricontrolla le quote e registra la puntata in una transazione che verifica il credito residuo.',
-          en: 'Selections, total odds, potential payout and a weekly limit in fictitious credits. On submission the API rechecks the odds and records the bet in a transaction that verifies the remaining allowance.',
+          it: 'Selezioni, quota totale, vincita potenziale e un limite settimanale in crediti fittizi. All’invio l’API ricontrolla le quote e registra la puntata in una transazione che verifica il credito residuo. Un aumento del limite vale solo dopo 7 giorni e al calcio d’inizio non si può più puntare.',
+          en: 'Selections, total odds, potential payout and a weekly limit in fictitious credits. On submission the API rechecks the odds and records the bet in a transaction that verifies the remaining allowance. A higher limit only takes effect after 7 days, and betting closes at kick-off.',
         },
       },
       {
@@ -520,7 +522,6 @@ export const caseStudies = [
   {
     slug: 'vagabondando',
     title: 'Vagabondando',
-    art: 'trekking',
     eyebrow: { it: 'SITO CLIENTE · NEXT.JS + SANITY · ONLINE', en: 'CLIENT SITE · NEXT.JS + SANITY · LIVE' },
     headline: { it: 'Diari di viaggio, scritti dalla cliente.', en: 'Travel journals, written by the client.' },
     intro: {
@@ -644,8 +645,8 @@ export const caseStudies = [
       },
     ],
     limits: {
-      it: 'Al 1° ottobre 2026 Vagabondando è online come demo non indicizzata dai motori di ricerca, in attesa che la cliente lo adotti: non ci sono ancora utenti reali né dati di traffico. La versione con pagamenti è stata completata e verificata con le chiavi di test di Stripe, mai con incassi reali. Il codice è in un repository privato.',
-      en: 'As of 1 October 2026, Vagabondando is live as a demo hidden from search engines while it awaits the client’s adoption: there are no real users or traffic figures yet. The payments version was completed and verified with Stripe test keys, never with real charges. The code is in a private repository.',
+      it: 'A dicembre 2026 Vagabondando è online come demo non indicizzata dai motori di ricerca, in attesa che la cliente lo adotti: non ci sono ancora utenti reali né dati di traffico. La versione con pagamenti è stata completata e verificata con le chiavi di test di Stripe, mai con incassi reali. Il codice è in un repository privato.',
+      en: 'As of December 2026, Vagabondando is live as a demo hidden from search engines while it awaits the client’s adoption: there are no real users or traffic figures yet. The payments version was completed and verified with Stripe test keys, never with real charges. The code is in a private repository.',
     },
     links: {
       demo: 'https://vagabondando.site',
@@ -654,7 +655,6 @@ export const caseStudies = [
   {
     slug: 'studybuddy',
     title: 'StudyBuddy v2',
-    art: 'studybuddy',
     eyebrow: { it: 'AI LOCALE · RAG · NEXT.JS + OLLAMA · IN USO', en: 'LOCAL AI · RAG · NEXT.JS + OLLAMA · IN DAILY USE' },
     headline: { it: 'Un tutor che conosce il tuo corso.', en: 'A tutor that knows your course.' },
     intro: {
@@ -664,8 +664,8 @@ export const caseStudies = [
     facts: [
       { label: { it: 'Ruolo', en: 'Role' }, value: { it: 'Progetto personale AI-assisted: architettura, scelta dei modelli e prodotto', en: 'Personal AI-assisted project: architecture, model selection and product' } },
       { label: { it: 'Stack', en: 'Stack' }, value: { it: 'Next.js 16 · React 19 · TypeScript · SQLite (Drizzle, sqlite-vec, FTS5) · Ollama · Transformers.js · Docker', en: 'Next.js 16 · React 19 · TypeScript · SQLite (Drizzle, sqlite-vec, FTS5) · Ollama · Transformers.js · Docker' } },
-      { label: { it: 'Scala', en: 'Scale' }, value: { it: '783 documenti da 9 corsi · 2.321 chunk · ~3–6 s per risposta su una RTX 4080 Super', en: '783 documents from 9 courses · 2,321 chunks · ~3–6 s per answer on an RTX 4080 Super' } },
-      { label: { it: 'Qualità e stato', en: 'Quality and status' }, value: { it: 'Oltre 80 file di test con node:test · set di eval dei prompt · in uso quotidiano, codice pubblico su GitHub', en: 'Over 80 test files with node:test · prompt eval sets · in daily use, public code on GitHub' } },
+      { label: { it: 'Scala', en: 'Scale' }, value: { it: 'A ottobre 2026: 783 documenti da 9 corsi, 2.321 passaggi · ~3–6 s per risposta su una RTX 4080 Super', en: 'As of October 2026: 783 documents from 9 courses, 2,321 passages · ~3–6 s per answer on an RTX 4080 Super' } },
+      { label: { it: 'Qualità e stato', en: 'Quality and status' }, value: { it: 'Circa 100 file di test con node:test · set di eval dei prompt · in uso quotidiano, codice pubblico su GitHub', en: 'About 100 test files with node:test · prompt eval sets · in daily use, public code on GitHub' } },
     ],
     problem: {
       it: 'I corsi online sono pieni di materiale ma poveri di interazione: ore di video e centinaia di file, e quando hai un dubbio ritrovare dove se ne parlava è lento. Gli assistenti AI generalisti non sanno cosa dice il tuo corso, inventano dettagli e chiedono di caricare il materiale su servizi esterni. Volevo un compagno di studio che risponda solo in base al corso citando le fonti, mi faccia ragionare invece di darmi la soluzione e programmi il ripasso, senza abbonamenti né API a consumo.',
@@ -691,10 +691,10 @@ export const caseStudies = [
         },
       },
       {
-        title: { it: 'Ripasso con SM-2', en: 'Spaced repetition with SM-2' },
+        title: { it: 'Ripasso dilazionato', en: 'Spaced repetition' },
         text: {
-          it: 'Le flashcard nascono da un argomento o da un concetto della mappa. Rispondi a parole tue, l’LLM valuta e l’algoritmo SM-2, lo stesso alla base di Anki, decide quando riproporre la carta.',
-          en: 'Flashcards come from a topic or a concept on the map. You answer in your own words, the LLM grades it, and the SM-2 algorithm, the one behind Anki, decides when to show the card again.',
+          it: 'Le flashcard nascono da un argomento o da un concetto della mappa. Rispondi a parole tue, l’LLM valuta e l’algoritmo FSRS decide quando riproporre la carta. Le carte nuove hanno un tetto giornaliero, così non si accumulano come arretrato.',
+          en: 'Flashcards come from a topic or a concept on the map. You answer in your own words, the LLM grades it, and the FSRS algorithm decides when to show the card again. New cards have a daily cap, so they don’t pile up as a backlog.',
         },
       },
       {
@@ -716,6 +716,20 @@ export const caseStudies = [
         text: {
           it: 'L’app analizza in sola lettura la cartella dei corsi, distingue corsi e specializzazioni e mostra un’anteprima modificabile prima di scrivere sul database. L’import gira in background; grazie a un hash per file salta quelli invariati, e i pochi video senza sottotitoli vengono trascritti da Whisper.',
           en: 'The app scans the courses folder read-only, tells courses apart from specialisations and shows an editable preview before writing to the database. Import runs in the background; a per-file hash lets it skip unchanged files, and the few videos without subtitles are transcribed by Whisper.',
+        },
+      },
+      {
+        title: { it: 'Analizza un file', en: 'Analyse a file' },
+        text: {
+          it: 'Trascini un PDF, una pagina o una trascrizione e scegli se ottenere riassunto, schede, glossario, mappa o flashcard. Il risultato si stampa in PDF; il file entra in libreria solo se lo chiedi.',
+          en: 'Drop in a PDF, a page or a transcript and choose a summary, study cards, a glossary, a map or flashcards. The result prints to PDF; the file only joins the library if you ask.',
+        },
+      },
+      {
+        title: { it: 'Appunti e lezioni audio', en: 'Notes and audio lessons' },
+        text: {
+          it: 'Appunti con il metodo Cornell, domande prima di iniziare un argomento e lezioni audio con verifiche durante l’ascolto.',
+          en: 'Notes using the Cornell method, questions before starting a topic and audio lessons with checks along the way.',
         },
       },
     ],
@@ -771,8 +785,8 @@ export const caseStudies = [
       {
         title: { it: 'Un voto non valido non azzera una carta', en: 'An invalid grade never resets a card' },
         text: {
-          it: 'Se il giudice LLM produce un output non valido anche dopo un nuovo tentativo, il sistema segnala un errore invece di registrare zero. Per SM-2 uno zero significa ricominciare da capo una carta già imparata.',
-          en: 'If the LLM judge returns invalid output even after a retry, the system reports an error instead of recording a zero. For SM-2, a zero means starting a card you already know from scratch.',
+          it: 'Se il giudice LLM produce un output non valido anche dopo un nuovo tentativo, il sistema segnala un errore invece di registrare zero. Nel ripasso uno zero significa ricominciare da capo una carta già imparata.',
+          en: 'If the LLM judge returns invalid output even after a retry, the system reports an error instead of recording a zero. In spaced repetition, a zero means starting a card you already know from scratch.',
         },
       },
       {
@@ -791,8 +805,8 @@ export const caseStudies = [
       },
     ],
     limits: {
-      it: 'Al 26 ottobre 2026 StudyBuddy v2 è in uso quotidiano e cresce per fasi, ciascuna con spec, eval e report. È un’app single-user e solo locale per scelta, senza autenticazione né sincronizzazione. La logica è coperta da test che girano senza Ollama e i prompt principali hanno un set di valutazione, ma la qualità del retrieval non è ancora misurata. Le illustrazioni SVG di un modello da 12B sono semplici e a volte imprecise, e le opzioni dei quiz possono riprendere frasi in inglese del materiale. Il codice è pubblico con licenza MIT, tranne il motore delle mappe, che resta sotto PolyForm Noncommercial.',
-      en: 'As of 26 October 2026, StudyBuddy v2 is in daily use and grows in phases, each with a spec, evals and a report. It is a single-user, local-only app by design, with no authentication or sync. The logic is covered by tests that run without Ollama and the main prompts have an evaluation set, but retrieval quality is not measured yet. SVG illustrations from a 12B model are simple and sometimes inaccurate, and quiz options can reuse English sentences from the material. The code is public under the MIT licence, except for the concept-map engine, which remains under PolyForm Noncommercial.',
+      it: 'StudyBuddy v2 riprende da zero un mio primo prototipo in Python e Streamlit. A dicembre 2026 è in uso quotidiano e continua a crescere. È un’app single-user e solo locale per scelta, senza autenticazione né sincronizzazione. La logica è coperta da test che girano senza Ollama e i prompt principali hanno un set di valutazione, ma la qualità del retrieval non è ancora misurata. Le illustrazioni SVG di un modello da 12B sono semplici e a volte imprecise, e le opzioni dei quiz possono riprendere frasi in inglese del materiale. Il codice è pubblico con licenza MIT, tranne il motore delle mappe, che resta sotto PolyForm Noncommercial.',
+      en: 'StudyBuddy v2 is a rewrite of my first prototype in Python and Streamlit. As of December 2026 it is in daily use and still growing. It is a single-user, local-only app by design, with no authentication or sync. The logic is covered by tests that run without Ollama and the main prompts have an evaluation set, but retrieval quality is not measured yet. SVG illustrations from a 12B model are simple and sometimes inaccurate, and quiz options can reuse English sentences from the material. The code is public under the MIT licence, except for the concept-map engine, which remains under PolyForm Noncommercial.',
     },
     links: {
       repo: 'https://github.com/Federico-Ordonselli/studybuddy-v2',
@@ -801,7 +815,6 @@ export const caseStudies = [
   {
     slug: 'covershift',
     title: 'Covershift',
-    art: 'covershift',
     eyebrow: { it: 'FULL STACK · NESTJS + REACT + SUPABASE · FASE 2', en: 'FULL STACK · NESTJS + REACT + SUPABASE · PHASE 2' },
     headline: { it: 'Scambi di turno, protetti fino al database.', en: 'Shift swaps, secured down to the database.' },
     intro: {
@@ -811,8 +824,8 @@ export const caseStudies = [
     facts: [
       { label: { it: 'Ruolo', en: 'Role' }, value: { it: 'Progetto personale AI-assisted: architettura, revisione, test e decisioni documentate', en: 'Personal AI-assisted project: architecture, review, testing and documented decisions' } },
       { label: { it: 'Stack', en: 'Stack' }, value: { it: 'NestJS · React 19 · TypeScript · Supabase (Postgres + Auth) · TypeORM · Zod · TanStack Query', en: 'NestJS · React 19 · TypeScript · Supabase (Postgres + Auth) · TypeORM · Zod · TanStack Query' } },
-      { label: { it: 'Qualità', en: 'Quality' }, value: { it: 'Oltre 380 test · 14 e2e Playwright con axe (WCAG 2.1 AA) · CodeQL, gitleaks, Trivy', en: 'Over 380 tests · 14 Playwright e2e tests with axe (WCAG 2.1 AA) · CodeQL, gitleaks, Trivy' } },
-      { label: { it: 'Stato', en: 'Status' }, value: { it: 'Fasi 1 e 2 completate · deploy su AWS predisposto · codice su GitHub', en: 'Phases 1 and 2 complete · AWS deployment prepared · code on GitHub' } },
+      { label: { it: 'Qualità', en: 'Quality' }, value: { it: 'Circa 390 test · 14 e2e Playwright con axe (WCAG 2.1 AA) · CodeQL, gitleaks, Trivy', en: 'About 390 tests · 14 Playwright e2e tests with axe (WCAG 2.1 AA) · CodeQL, gitleaks, Trivy' } },
+      { label: { it: 'Stato', en: 'Status' }, value: { it: 'API e web app complete · non pubblicato online · codice su GitHub', en: 'API and web app complete · not deployed online · code on GitHub' } },
     ],
     problem: {
       it: 'Nei team operativi i turni si scambiano di continuo, e ogni scambio deve rispettare regole precise: chi prende un turno deve essere abilitato alla postazione e avere una certificazione che non scade prima della fine. L’obiettivo era rendere lo scambio semplice per il personale e verificabile per il manager, in un’applicazione dove i dati di un’organizzazione non possano finire in un’altra, nemmeno per un bug del backend.',
@@ -926,8 +939,8 @@ export const caseStudies = [
       },
     ],
     limits: {
-      it: 'Covershift è un progetto personale impostato come prodotto, non un servizio in uso: non ha clienti né dati reali, e gli account arrivano dal seed perché la registrazione pubblica è disattivata. Al 26 ottobre 2026 sono complete le fasi 1 (API) e 2 (web app); il deploy su AWS ECS Fargate è predisposto con Docker e Terraform ma non ancora attivo, quindi non c’è una demo online. L’interfaccia è in inglese.',
-      en: 'Covershift is a personal project set up as a product, not a service in use: it has no customers or real data, and accounts come from the seed because public sign-up is disabled. As of 26 October 2026, phases 1 (API) and 2 (web app) are complete; deployment to AWS ECS Fargate is prepared with Docker and Terraform but not yet live, so there is no online demo. The interface is in English.',
+      it: 'Covershift è un progetto personale impostato come prodotto, non un servizio in uso: non ha clienti né dati reali, e gli account arrivano dal seed perché la registrazione pubblica è disattivata. A dicembre 2026 API e web app sono complete. L’API ha la sua immagine Docker, ma la pubblicazione su AWS è solo pianificata, quindi non c’è una demo online. L’interfaccia è in inglese.',
+      en: 'Covershift is a personal project set up as a product, not a service in use: it has no customers or real data, and accounts come from the seed because public sign-up is disabled. As of December 2026, the API and web app are complete. The API has its Docker image, but deployment to AWS is only planned, so there is no online demo. The interface is in English.',
     },
     links: {
       repo: 'https://github.com/Federico-Ordonselli/covershift',
@@ -938,7 +951,6 @@ export const caseStudies = [
   {
     slug: 'weirder',
     title: 'Weirder',
-    art: 'weirder',
     eyebrow: { it: 'WEB APP · TYPESCRIPT + THREE.JS + WEBASSEMBLY', en: 'WEB APP · TYPESCRIPT + THREE.JS + WEBASSEMBLY' },
     headline: { it: 'Un CAD per chi odia i CAD.', en: 'A CAD for people who hate CAD.' },
     intro: {
@@ -990,7 +1002,6 @@ export const caseStudies = [
   {
     slug: 'manpietro',
     title: 'Manpietro',
-    art: 'manpietro',
     eyebrow: { it: 'SITO CLIENTE · NEXT.JS + SANITY', en: 'CLIENT SITE · NEXT.JS + SANITY' },
     headline: { it: 'La musica non si ferma tra una pagina e l’altra.', en: 'The music keeps playing from page to page.' },
     intro: {
@@ -1015,16 +1026,17 @@ export const caseStudies = [
       { title: { it: 'Player persistente', en: 'Persistent player' }, text: { it: 'Coda che segue la lista filtrata, autoplay, salto automatico in caso di errore, scorciatoie da tastiera e controlli dal blocco schermo con la Media Session API.', en: 'A queue that follows the filtered list, autoplay, automatic skip on errors, keyboard shortcuts and lock-screen controls via the Media Session API.' } },
       { title: { it: 'Catalogo filtrabile', en: 'Filterable catalogue' }, text: { it: 'Ricerca e filtri per genere, BPM e tonalità salvati nell’URL, quindi condivisibili.', en: 'Search and filters by genre, BPM and key, saved in the URL so they can be shared.' } },
       { title: { it: 'Album con Canvas', en: 'Albums with Canvas' }, text: { it: 'Video in loop in stile Spotify nel player espanso, caricati in modo differito nelle liste.', en: 'Spotify-style looping videos in the expanded player, lazy-loaded in lists.' } },
+      { title: { it: 'Il cliente decide l’ordine', en: 'The client sets the order' }, text: { it: 'Beat, kit e album si riordinano trascinandoli nel pannello. Da lì si scelgono anche le sezioni e i pulsanti della homepage.', en: 'Beats, kits and albums are reordered by dragging them in the dashboard, which also controls the homepage’s sections and buttons.' } },
       { title: { it: 'Condivisione e misure', en: 'Sharing and measurement' }, text: { it: 'Open Graph dinamico per ogni beat e analytics cookieless con Umami su play, filtri e click d’acquisto.', en: 'Dynamic Open Graph for every beat and cookieless Umami analytics on plays, filters and purchase clicks.' } },
     ],
     screenshots: [
-      { src: '/projects/manpietro/home.webp', width: 1440, height: 900, alt: { it: 'Homepage di Manpietro: il nome a tutta larghezza su un video scuro, con i pulsanti Ascolta i beat e Vedi le licenze.', en: 'The Manpietro homepage: the name spanning the width over a dark video, with Listen to the beats and See licences buttons.' }, caption: { it: 'Homepage', en: 'Homepage' } },
+      { src: '/projects/manpietro/home.webp', width: 1440, height: 900, alt: { it: 'Homepage di Manpietro: il nome a tutta larghezza su un video scuro, con i pulsanti Kits e Ascolta l’Album.', en: 'The Manpietro homepage: the name spanning the width over a dark video, with Kits and Listen to the Album buttons.' }, caption: { it: 'Homepage', en: 'Homepage' } },
       { src: '/projects/manpietro/player-mobile.webp', width: 720, height: 1558, alt: { it: 'Player espanso su telefono: copertina del beat COLD, genere, BPM e tonalità, waveform, controlli e pulsante Acquista.', en: 'Expanded player on a phone: cover of the beat COLD, genre, BPM and key, waveform, controls and a Buy button.' }, caption: { it: 'Player espanso da telefono', en: 'Expanded player on mobile' } },
       { src: '/projects/manpietro/catalog-player.webp', width: 1440, height: 900, alt: { it: 'Catalogo con ricerca, filtri per genere, tonalità e BPM, copertine dei beat e la barra del player in riproduzione in basso.', en: 'The catalogue with search, genre, key and BPM filters, beat covers and the playing player bar at the bottom.' }, caption: { it: 'Catalogo e player in riproduzione', en: 'Catalogue with the player running' } },
     ],
     screenshotNote: {
-      it: 'Schermate del 23 novembre 2026 dal sito online.',
-      en: 'Screenshots taken on 23 November 2026 from the live site.',
+      it: 'Schermate dal sito online: la homepage è del 21 dicembre 2026, le altre del 23 novembre.',
+      en: 'Screenshots from the live site: the homepage was taken on 21 December 2026, the others on 23 November.',
     },
     decisions: [
       { title: { it: 'Waveform senza scaricare l’audio', en: 'Waveforms without downloading the audio' }, text: { it: '120 picchi vengono pre-calcolati nello Studio con la Web Audio API (o con ffmpeg) e salvati con il beat: il sito disegna la waveform senza scaricare l’MP3.', en: '120 peaks are pre-computed in the Studio with the Web Audio API (or ffmpeg) and stored with the beat: the site draws the waveform without downloading the MP3.' } },
@@ -1035,13 +1047,12 @@ export const caseStudies = [
       it: 'Non è un e-commerce: l’acquisto avviene su BeatStars, via Instagram o email. Ogni beat va caricato anche su Sanity, scelta consapevole al posto di un’integrazione che BeatStars non permette.',
       en: 'It is not an e-commerce site: purchases happen on BeatStars, Instagram or email. Each beat also has to be uploaded to Sanity, a deliberate trade-off in place of an integration BeatStars doesn’t allow.',
     },
-    links: { demo: 'https://manpietro.vercel.app' },
+    links: { demo: 'https://manpietro.com' },
     demoNote: { it: 'Il codice è in un repository privato del progetto cliente.', en: 'The code is in a private client repository.' },
   },
   {
     slug: 'famulus',
     title: 'Famulus',
-    art: 'compagnia',
     eyebrow: { it: 'APP ANDROID · JAVASCRIPT + CAPACITOR', en: 'ANDROID APP · JAVASCRIPT + CAPACITOR' },
     headline: { it: 'I dadi restano veri. Le somme le fa lui.', en: 'The dice stay real. It does the maths.' },
     intro: {
@@ -1051,8 +1062,8 @@ export const caseStudies = [
     facts: [
       { label: { it: 'Piattaforme', en: 'Platforms' }, value: { it: 'Web app offline · app Android (Capacitor 8)', en: 'Offline web app · Android app (Capacitor 8)' } },
       { label: { it: 'Stack', en: 'Stack' }, value: { it: 'HTML, CSS e JavaScript vanilla (ES modules) · zero dipendenze runtime · nessun build step', en: 'Vanilla HTML, CSS and JavaScript (ES modules) · zero runtime dependencies · no build step' } },
-      { label: { it: 'Qualità', en: 'Quality' }, value: { it: '51 test di logica · 79 Playwright a 320/390/1280 px · WebKit in Docker · 14 prove sull’app Android', en: '51 logic tests · 79 Playwright tests at 320/390/1280 px · WebKit in Docker · 14 checks on the Android app' } },
-      { label: { it: 'Stato', en: 'Status' }, value: { it: 'Build release firmata · pubblicazione su Google Play in corso', en: 'Signed release build · Google Play release in progress' } },
+      { label: { it: 'Qualità', en: 'Quality' }, value: { it: '52 test di logica · 81 in Chromium · 79 in WebKit · 14 prove sull’app Android', en: '52 logic tests · 81 in Chromium · 79 in WebKit · 14 checks on the Android app' } },
+      { label: { it: 'Stato', en: 'Status' }, value: { it: 'Inviata al test chiuso di Google Play l’8 dicembre 2026', en: 'Submitted for closed testing on Google Play on 8 December 2026' } },
     ],
     problem: {
       it: 'Alla prima partita di D&D la scheda cartacea è un muro di numeri: non si sa quale bonus usare, si sbagliano le somme e il tavolo aspetta. Le app esistenti spesso tirano i dadi al posto tuo, togliendo la parte più bella del gioco.',
@@ -1065,6 +1076,7 @@ export const caseStudies = [
     features: [
       { title: { it: 'Guida al tiro', en: 'Roll guide' }, text: { it: 'Tocchi un bonus: dado da tirare, cosa aggiungere e perché. Scrivi il d20 e vedi il totale, con vantaggio e svantaggio spiegati.', en: 'Tap a bonus: which die to roll, what to add and why. Type the d20 and see the total, with advantage and disadvantage explained.' } },
       { title: { it: 'Armi e magie SRD', en: 'SRD weapons and spells' }, text: { it: '38 armi con colpire, danni e critici calcolati e 339 incantesimi in italiano filtrabili, con slot, concentrazione e CD.', en: '38 weapons with to-hit, damage and criticals calculated, and 339 filterable spells in Italian with slots, concentration and DC.' } },
+      { title: { it: 'Aiutami a scegliere', en: 'Help me choose' }, text: { it: 'Scrivi con parole tue cosa vuoi fare, per esempio nuotare o curare, e l’app trova la prova giusta.', en: 'Write what you want to do in your own words, such as swim or heal, and the app finds the right check.' } },
       { title: { it: 'Creazione guidata', en: 'Guided creation' }, text: { it: 'Quattro passi per creare il personaggio, scheda d’esempio al primo avvio e “? Spiegami” in ogni sezione.', en: 'Four steps to create a character, a sample sheet on first launch and “? Explain” in every section.' } },
       { title: { it: 'Dati al sicuro', en: 'Safe data' }, text: { it: 'Salvataggi locali con quarantena dei file illeggibili, copia privata su Android, export/import JSON e stampa A4.', en: 'Local saves with quarantine for unreadable data, a private copy on Android, JSON export/import and A4 printing.' } },
     ],
@@ -1093,7 +1105,6 @@ export const caseStudies = [
   {
     slug: 'do-sta',
     title: 'Do sta?',
-    art: 'do-sta',
     eyebrow: { it: 'APP MOBILE · FLUTTER + FASTAPI + AI LOCALE', en: 'MOBILE APP · FLUTTER + FASTAPI + LOCAL AI' },
     headline: { it: 'Dove sta il cavo HDMI? Te lo dice il telefono.', en: 'Where’s the HDMI cable? Your phone knows.' },
     intro: {
@@ -1141,6 +1152,8 @@ export const caseStudies = [
     },
     links: {},
   },
+  ...appCaseStudies,
+  ...dataCaseStudies,
 ];
 
 export function getCaseStudy(slug) {

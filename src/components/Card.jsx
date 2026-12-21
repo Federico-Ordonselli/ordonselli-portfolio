@@ -2,17 +2,17 @@ import Link from "./LocalLink";
 import Tag from "./Tag.jsx";
 import ProjectArt from "./ProjectArt.jsx";
 
-function Card({ title, desc, tags, link, caseStudy, icon, art: artKind }) {
+function Card({ title, desc, tags, link, caseStudy, icon }) {
   const external = Boolean(link) && link !== "#";
   const interactive = Boolean(caseStudy) || external;
-  // `art` dai dati ha la precedenza; la mappa per titolo resta per le anteprime illustrate storiche.
-  const art = artKind ?? { 'Runebog GM': 'runebog', Vagabondando: 'trekking', Matchday: 'matchday', Covershift: 'covershift', 'StudyBuddy v2': 'studybuddy' }[title];
+  // Ogni approfondimento ha la sua anteprima, ricavata dallo slug.
+  const slug = caseStudy?.split('/').pop();
   // Un approfondimento interno ha la precedenza sul link esterno: la pagina riporta comunque al codice.
   const Root = caseStudy ? Link : external ? "a" : "div";
   const linkProps = caseStudy ? { href: caseStudy } : external ? { href: link, target: "_blank", rel: "noopener noreferrer" } : {};
   return (
-    <Root id={title.toLowerCase().replace(/[^a-z0-9]+/g, '-')} className={`card${interactive ? ' card--link' : ''}${art ? ' card--art' : ''}`} {...linkProps}>
-      {art && <ProjectArt kind={art} />}
+    <Root id={title.toLowerCase().replace(/[^a-z0-9]+/g, '-')} className={`card${interactive ? ' card--link' : ''}${slug ? ' card--art' : ''}`} {...linkProps}>
+      {slug && <ProjectArt slug={slug} />}
       {icon && <div className="card-icon">{icon}</div>}
       <div className="card-heading">
         <h3>{title}</h3>

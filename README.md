@@ -39,9 +39,11 @@ Modifica lì nome, ruolo, tagline, contatti, l'elenco dei progetti
 qui, quindi non serve toccare il codice delle pagine per aggiornare le schede.
 I testi della nuova homepage sono in `src/views/HomePage.jsx`; gli approfondimenti
 sono in `src/data/expertise.js`. Le pagine di approfondimento dei progetti
-(`/projects/[slug]`) leggono `src/data/caseStudies.js`; le schermate stanno in
-`public/projects/<slug>/`. Le anteprime dei tre progetti sono illustrazioni
-HTML/SVG, non screenshot dei prodotti. Non viene pubblicata una tariffa oraria.
+(`/projects/[slug]`) leggono `src/data/caseStudies.js`, che riunisce anche
+`caseStudiesApps.js` e `caseStudiesData.js`. Ogni progetto ha una pagina e
+un'anteprima presa da una schermata reale: per aggiungerne uno servono la scheda in
+`content.js`, il testo in uno di questi file, le immagini in `public/projects/` e
+l'anteprima in `src/data/covers.js`. Non viene pubblicata una tariffa oraria.
 
 La demo ha tre composizioni: **Minimal** (studio monocromatico), **Explore**
 (viaggi con fotografie e selettore di destinazione), **Mix** (layout editoriale,
@@ -68,7 +70,8 @@ src/
   views/                 # homepage e viste originali
   data/content.js        # contenuti originali IT/EN
   data/expertise.js      # percorsi per tecnologia, con progetti collegati
-  data/caseStudies.js    # approfondimenti dei progetti IT/EN
+  data/caseStudies*.js   # approfondimenti dei progetti IT/EN
+  data/covers.js         # anteprima di ogni progetto
   index.css              # stili delle schede originali
   showcase.css           # homepage, navigazione e approfondimenti
   proxy.js               # Content Security Policy con nonce per richiesta
