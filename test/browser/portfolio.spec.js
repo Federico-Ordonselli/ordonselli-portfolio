@@ -9,7 +9,7 @@ test('homepage renders, interactive demo works and layout stays within the viewp
   expect(response.status()).toBe(200);
   expect(response.headers()['content-security-policy']).toContain("'nonce-");
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Your next');
-  await expect(page.locator('.featured-project')).toHaveCount(6);
+  await expect(page.locator('.featured-project')).toHaveCount(5);
   await page.getByRole('button', { name: 'Explore', exact: true }).click();
   await expect(page.locator('.preview-explore')).toBeVisible();
   await expect(page.locator('.explore-switcher strong')).toHaveText('Dolomites');

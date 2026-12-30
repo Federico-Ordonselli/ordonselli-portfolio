@@ -5,7 +5,6 @@ const cover = (path, width, height, bg = '#ebece3') => ({ src: `/projects/${path
 export const covers = {
   aerides: cover('aerides/22-event-detail-full-raid-owner.webp', 1440, 900),
   'runebog-gm': cover('runebog/map.jpg', 1000, 633),
-  weirder: cover('weirder/box-with-lid.webp', 1440, 860),
   matchday: cover('matchday/fixtures.png', 1000, 633),
   covershift: cover('covershift/schedule.png', 1280, 720),
   attestia: cover('attestia/summary.webp', 1360, 900),

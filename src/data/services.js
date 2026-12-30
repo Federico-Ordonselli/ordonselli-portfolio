@@ -57,19 +57,19 @@ export const services = [
       it: [
         ['Prenotazioni e turni', 'Aerides gestisce posti per ruolo, lista d’attesa e promozione automatica senza overbooking. Covershift pianifica i turni e li fa scambiare tra colleghi, con l’approvazione del responsabile.'],
         ['Accessi e dati al sicuro', 'Login, permessi per ruolo o per gruppo, dati separati tra clienti diversi e salvataggio in cloud. Ogni utente vede solo ciò che gli spetta.'],
-        ['Funziona anche offline', 'Quando serve, l’app si installa sul telefono o sul computer e continua a funzionare senza connessione, come Runebog e Weirder.'],
+        ['Funziona anche offline', 'Quando serve, l’app si installa sul telefono o sul computer e continua a funzionare senza connessione, come Runebog.'],
       ],
       en: [
         ['Bookings and shifts', 'Aerides handles role-based slots, a waitlist and automatic promotion without overbooking. Covershift schedules shifts and lets colleagues swap them, with manager approval.'],
         ['Secure sign-in and data', 'Login, role or group permissions, data kept separate between different clients and cloud saves. Every user sees only what they should.'],
-        ['Works offline too', 'When needed, the app installs on a phone or computer and keeps working without a connection, like Runebog and Weirder.'],
+        ['Works offline too', 'When needed, the app installs on a phone or computer and keeps working without a connection, like Runebog.'],
       ],
     },
     steps: {
       it: [['Capire il processo', 'Partiamo da come lavori oggi e da cosa ti fa perdere tempo. Definiamo insieme la prima versione utile.'], ['Prima versione funzionante', 'Ti consegno presto qualcosa da usare davvero, poi lo miglioriamo con il tuo riscontro.'], ['Messa online e crescita', 'Pubblico l’app, verifico i flussi più importanti con test automatici e la faccio crescere quando servono nuove funzioni.']],
       en: [['Understand the process', 'We start from how you work today and what wastes your time. Together we define the first useful version.'], ['A working first version', 'You soon get something you can actually use, then we improve it with your feedback.'], ['Launch and growth', 'I publish the app, check the key flows with automated tests and grow it when you need new features.']],
     },
-    projects: ['Aerides', 'Covershift', 'Runebog GM', 'Weirder'],
+    projects: ['Aerides', 'Covershift', 'Runebog GM'],
     cta: { it: 'Parliamo del tuo progetto', en: 'Let’s talk about your project' },
     mailSubject: { it: 'Preventivo web app', en: 'Web app quote' },
   },

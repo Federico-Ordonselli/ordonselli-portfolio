@@ -99,17 +99,6 @@ const RAW = {
         caseStudy: "/projects/runebog-gm",
       },
       {
-        title: "Weirder",
-        desc: tr(
-          "Un “CAD per chi odia i CAD” da usare sul tablet: disegni la forma a mano, l’app raddrizza il tratto, scrivi le misure in millimetri e alzi il pezzo, poi esporti uno STL o 3MF sempre stampabile. Sotto c’è un modello “a ricetta” valutato con manifold-3d in WebAssembly; penna e dito hanno ruoli separati grazie ai Pointer Events. PWA installabile e offline, in TypeScript e three.js senza framework.",
-          "A “CAD for people who hate CAD” for tablets: sketch the shape by hand, the app straightens the stroke, you type the measurements in millimetres and extrude the part, then export an STL or 3MF that always prints. Underneath, a “recipe” model is evaluated with manifold-3d in WebAssembly; pen and finger have separate roles thanks to Pointer Events. An installable, offline PWA in TypeScript and three.js with no framework."
-        ),
-        tags: ["TypeScript", "three.js", "WebAssembly", "manifold-3d", "PWA", "Playwright"],
-        color: "#6C63FF",
-        link: "https://weirder.vercel.app",
-        caseStudy: "/projects/weirder",
-      },
-      {
         title: "Matchday",
         desc: tr(
           "Piattaforma di scommesse sportive simulate con partite reali dei cinque principali campionati europei, quote generate dall’applicazione e crediti fittizi. Monorepo TypeScript con sito React, API Express su PostgreSQL e backoffice Angular, testato con Vitest e Cypress e pubblicato su Vercel.",

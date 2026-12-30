@@ -946,59 +946,8 @@ export const caseStudies = [
       repo: 'https://github.com/Federico-Ordonselli/covershift',
     },
   },
-  // Weirder, Manpietro, Famulus e Do sta? seguono le overview di progetto del
+  // Manpietro, Famulus e Do sta? seguono le overview di progetto del
   // 18 novembre 2026 (~/progetti/overviews_1811). Schermate del 23 novembre 2026.
-  {
-    slug: 'weirder',
-    title: 'Weirder',
-    eyebrow: { it: 'WEB APP · TYPESCRIPT + THREE.JS + WEBASSEMBLY', en: 'WEB APP · TYPESCRIPT + THREE.JS + WEBASSEMBLY' },
-    headline: { it: 'Un CAD per chi odia i CAD.', en: 'A CAD for people who hate CAD.' },
-    intro: {
-      it: 'Weirder è un’app web per disegnare dal tablet oggetti funzionali da stampare in 3D: supporti, scatoline, ricambi con misure precise. Disegni la forma come su un foglio, l’app la raddrizza, scrivi le misure in millimetri, alzi il pezzo, aggiungi i fori ed esporti un file pronto per lo slicer. L’obiettivo dichiarato: se per fare una scatola serve un tutorial, il progetto ha fallito.',
-      en: 'Weirder is a web app for designing functional 3D-printable objects on a tablet: brackets, small boxes, spare parts with exact measurements. You sketch the shape as if on paper, the app straightens it, you type the measurements in millimetres, extrude the part, add holes and export a file ready for the slicer. The stated goal: if making a box needs a tutorial, the project has failed.',
-    },
-    facts: [
-      { label: { it: 'Dispositivo', en: 'Device' }, value: { it: 'Tablet Android con penna (Galaxy Tab S9 FE) · iPad secondario', en: 'Android tablet with a pen (Galaxy Tab S9 FE) · iPad as secondary' } },
-      { label: { it: 'Stack', en: 'Stack' }, value: { it: 'TypeScript · Vite · three.js · manifold-3d (WASM) · IndexedDB · PWA', en: 'TypeScript · Vite · three.js · manifold-3d (WASM) · IndexedDB · PWA' } },
-      { label: { it: 'Qualità', en: 'Quality' }, value: { it: 'Vitest su geometria, modello, schizzo ed export · e2e Playwright con penna simulata', en: 'Vitest on geometry, model, sketch and export · Playwright e2e with a simulated pen' } },
-      { label: { it: 'Stato', en: 'Status' }, value: { it: 'MVP funzionante online · in rifinitura sul tablet di riferimento', en: 'Working MVP online · being refined on the reference tablet' } },
-    ],
-    problem: {
-      it: 'Per stampare un supporto o una scatola con misure precise oggi serve un CAD parametrico: alberi di feature, vincoli, pannelli, tastiera. È troppo per un oggetto da cinque minuti, e i modellatori “facili” spesso esportano mesh che lo slicer deve riparare.',
-      en: 'Printing a bracket or a box with exact dimensions today means a parametric CAD: feature trees, constraints, panels and a keyboard. That is too much for a five-minute object, and “easy” modellers often export meshes the slicer has to repair.',
-    },
-    solution: {
-      it: 'Un ciclo unico disegna → misura → alza → modifica, tutto con penna e dito. Il progetto è una “ricetta” di operazioni (schizzo con misure, estrusione, foro…) valutata da manifold-3d in WebAssembly, la stessa libreria geometrica di OpenSCAD: cambi una misura e il pezzo si ricalcola, e ogni esportazione è un solido chiuso per costruzione. L’interfaccia è scritta a mano senza framework, con bottoni da almeno 44 px.',
-      en: 'A single draw → measure → extrude → edit loop, all with pen and finger. A project is a “recipe” of operations (sketch with dimensions, extrusion, hole…) evaluated by manifold-3d in WebAssembly, the same geometry library OpenSCAD uses: change a measurement and the part is recomputed, and every export is a closed solid by construction. The UI is hand-written with no framework and buttons of at least 44 px.',
-    },
-    features: [
-      { title: { it: 'Schizzo raddrizzato', en: 'Straightened sketching' }, text: { it: 'Il tratto a mano diventa segmenti e archi; tocchi un lato e scrivi la misura su un tastierino numerico grande.', en: 'The freehand stroke becomes segments and arcs; tap a side and type its length on a large numeric keypad.' } },
-      { title: { it: 'Alza, tira e spingi', en: 'Extrude, push and pull' }, text: { it: 'Estrusione con una maniglia, push/pull su qualsiasi faccia e disegno anche da vista frontale o laterale.', en: 'Extrusion with a handle, push/pull on any face, and sketching from front or side views too.' } },
-      { title: { it: 'Fori e modelli pronti', en: 'Holes and ready-made templates' }, text: { it: 'Fori per viti standard che attraversano solo la parete toccata; scatola con coperchio, supporto a L, distanziale e piastra forata.', en: 'Standard screw holes that only cut through the touched wall; a box with lid, L-bracket, spacer and drilled plate.' } },
-      { title: { it: 'Export sempre stampabile', en: 'Always-printable export' }, text: { it: 'Unisce i corpi, verifica che il solido sia chiuso, lo appoggia a Z = 0 e scarica STL o 3MF.', en: 'Merges the bodies, checks the solid is closed, places it at Z = 0 and downloads an STL or 3MF.' } },
-    ],
-    shotLayout: 'grid',
-    screenshots: [
-      { src: '/projects/weirder/sketch.webp', width: 1440, height: 860, alt: { it: 'Un quadrilatero disegnato a mano e già raddrizzato sulla griglia, con le etichette delle misure 80 e 53 e il tastierino numerico aperto sul lato 2.', en: 'A hand-drawn quadrilateral already straightened on the grid, with dimension labels 80 and 53 and the numeric keypad open on side 2.' }, caption: { it: 'Schizzo e misure in millimetri', en: 'Sketch and measurements in millimetres' } },
-      { src: '/projects/weirder/radial-menu.webp', width: 1440, height: 860, alt: { it: 'Una scatola selezionata con il menu radiale attorno: Svuota, Arrotonda, Buco, Sposta, Ruota, Duplica, Elimina.', en: 'A selected box with the radial menu around it: Hollow, Round, Hole, Move, Rotate, Duplicate, Delete.' }, caption: { it: 'Menu sull’oggetto, niente pannelli', en: 'On-object menu, no panels' } },
-      { src: '/projects/weirder/box-with-lid.webp', width: 1440, height: 860, alt: { it: 'Scatola con coperchio dal modello pronto, con un foro per vite M3 sulla parete frontale.', en: 'A box with lid from the ready-made template, with an M3 screw hole in the front wall.' }, caption: { it: 'Scatola con coperchio e foro M3', en: 'Box with lid and an M3 hole' } },
-    ],
-    screenshotNote: {
-      it: 'Schermate del 23 novembre 2026 dal browser desktop, con input della penna simulato come nei test e2e. L’app è pensata per il tablet.',
-      en: 'Screenshots taken on 23 November 2026 in a desktop browser, with pen input simulated as in the e2e tests. The app is designed for tablets.',
-    },
-    decisions: [
-      { title: { it: 'Un modello a ricetta, non una mesh', en: 'A recipe model, not a mesh' }, text: { it: 'Il progetto salva la lista di operazioni, non i triangoli. Annulla/ripeti diventa semplice e una misura cambiata ricalcola tutto. L’albero però non si mostra mai: si modifica toccando l’oggetto.', en: 'The project stores the list of operations, not the triangles. Undo/redo becomes simple and a changed measurement recomputes everything. The tree is never shown, though: you edit by touching the object.' } },
-      { title: { it: 'Solidi chiusi per costruzione', en: 'Closed solids by construction' }, text: { it: 'Estrusioni, unioni e sottrazioni passano da manifold-3d. Valori di arrotondamento o svuotamento che cancellerebbero parti sottili vengono rifiutati prima, non scoperti nello slicer.', en: 'Extrusions, unions and subtractions go through manifold-3d. Rounding or hollowing values that would erase thin parts are rejected up front, not discovered in the slicer.' } },
-      { title: { it: 'Penna e dito, ruoli separati', en: 'Pen and finger, separate roles' }, text: { it: 'Con i Pointer Events la penna disegna e il dito naviga; il palmo appoggiato non muove la vista. Un interruttore permette di disegnare col dito quando la penna non c’è.', en: 'With Pointer Events the pen draws and the finger navigates; a resting palm doesn’t move the view. A toggle lets you draw with a finger when there is no pen.' } },
-    ],
-    limits: {
-      it: 'È un MVP personale: niente scultura organica, assemblaggi mobili, materiali o slicing, e volutamente niente alberi di feature o vincoli. È ottimizzato per un tablet Android con penna; su iPad funziona ma è meno provato.',
-      en: 'It is a personal MVP: no organic sculpting, moving assemblies, materials or slicing, and deliberately no feature trees or constraints. It is optimised for an Android tablet with a pen; it works on iPad but has been tested less.',
-    },
-    links: { demo: 'https://weirder.vercel.app' },
-    demoNote: { it: 'Si usa meglio da tablet. Il codice è in un repository privato.', en: 'Best used on a tablet. The code is in a private repository.' },
-  },
   {
     slug: 'manpietro',
     title: 'Manpietro',

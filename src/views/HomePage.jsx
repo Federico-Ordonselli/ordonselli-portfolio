@@ -16,7 +16,6 @@ export default function HomePage() {
   const data = getContent(lang);
   const selected = [
     { title: 'Runebog GM', slug: 'runebog-gm', category: 'WEB APP / NEXT.JS', desc: en ? 'An entire world, organised in a web app.' : 'Un intero mondo, organizzato in una web app.', tags: ['Map editor', 'Cloud save', 'Auth.js'] },
-    { title: 'Weirder', slug: 'weirder', category: en ? 'WEB APP / 3D + WASM' : 'WEB APP / 3D + WASM', desc: en ? 'Sketch on a tablet, print a real part.' : 'Disegni sul tablet, stampi un pezzo vero.', tags: ['three.js', 'WebAssembly', 'PWA'] },
     { title: 'Manpietro', slug: 'manpietro', category: en ? 'CLIENT SITE / AUDIO' : 'SITO CLIENTE / AUDIO', desc: en ? 'A beat catalogue that never stops playing.' : 'Un catalogo di beat che non smette di suonare.', tags: ['Next.js', 'Sanity', 'Zustand'] },
     { title: 'Famulus', slug: 'famulus', category: en ? 'ANDROID APP / D&D' : 'APP ANDROID / D&D', desc: en ? 'Your first D&D game, explained roll by roll.' : 'La prima partita a D&D, spiegata tiro per tiro.', tags: ['JavaScript', 'Capacitor', 'Playwright'] },
     { title: 'Vagabondando', slug: 'vagabondando', category: en ? 'CLIENT SITE / CMS' : 'SITO CLIENTE / CMS', desc: en ? 'Travel stories, written by the client herself.' : 'Racconti di viaggio, scritti dalla cliente.', tags: ['Next.js', 'Sanity CMS', 'Resend'] },
