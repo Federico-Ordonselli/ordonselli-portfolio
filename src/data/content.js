@@ -187,39 +187,6 @@ const RAW = {
         caseStudy: "/projects/famulus",
       },
       {
-        title: "Chi porta?",
-        desc: tr(
-          "App per organizzare cene tra amici: inviti con codice, risposte e lista di cosa portare, aggiornata in tempo reale. Se due persone prendono lo stesso elemento, ne vince una sola. Flutter e Firebase, con le regole di sicurezza coperte da test. Provata sugli emulatori, non ancora pubblicata.",
-          "An app for organising dinners with friends: invitation codes, replies and a list of what to bring, updated in real time. If two people claim the same item, only one wins. Flutter and Firebase, with tested security rules. Tried on emulators, not yet published."
-        ),
-        tags: ["Flutter", "Firebase", "Firestore", "TypeScript", "Riverpod"],
-        color: "#F7971E",
-        link: "#",
-        caseStudy: "/projects/chi-porta",
-      },
-      {
-        title: "GymCard",
-        desc: tr(
-          "App per la palestra con catalogo di esercizi, schede personali, timer di recupero e storico. Funziona senza rete e senza account: se l’app si chiude a metà allenamento, riprende da dove eri. Flutter, Bloc e notifiche native su Android.",
-          "A gym app with an exercise catalogue, personal plans, a rest timer and a history. It works offline and without an account: if the app closes mid-workout, it picks up where you left off. Flutter, Bloc and native Android notifications."
-        ),
-        tags: ["Flutter", "Bloc", "Hive", "REST API", "Android"],
-        color: "#43B89C",
-        link: "#",
-        caseStudy: "/projects/gymcard",
-      },
-      {
-        title: "qrinventory",
-        desc: tr(
-          "Inventario self-hosted di oggetti fisici con QR code: ogni oggetto e contenitore ha un’etichetta che, inquadrata dal telefono, apre la sua scheda. API FastAPI e SQLModel su SQLite, contenitori annidati senza cicli, fogli di etichette PDF e scanner dalla fotocamera. Gira in Docker sul PC di casa, in HTTPS con Caddy e Let’s Encrypt, senza aprire porte del router.",
-          "A self-hosted inventory of physical objects with QR codes: every item and container has a label that opens its page when scanned with a phone. A FastAPI and SQLModel API on SQLite, nested containers with cycle protection, PDF label sheets and a camera scanner. It runs in Docker on a home PC, over HTTPS with Caddy and Let’s Encrypt, without opening any router ports."
-        ),
-        tags: ["FastAPI", "SQLModel", "SQLite", "Docker", "Caddy", "pytest"],
-        color: "#6C63FF",
-        link: "#",
-        caseStudy: "/projects/qrinventory",
-      },
-      {
         title: "StudyBuddy v2",
         desc: tr(
           "Tutor di studio AI che gira tutto in locale: ogni corso online scaricato diventa un tutor socratico che cita il minuto esatto del video. Ricerca ibrida (sqlite-vec + BM25, fusione RRF, cross-encoder su GPU), quiz valutati da un LLM, ripasso con FSRS, mappe concettuali esplorabili e set di eval per misurare i prompt. In uso quotidiano.",
@@ -243,83 +210,6 @@ const RAW = {
       },
     ],
     cyber: [
-      {
-        title: "Do sta?",
-        desc: tr(
-          "Inventario di casa offline-first (“dove sta il cavo HDMI?”): luoghi e contenitori annidati, quantità per posizione, foto, etichette QR. Il telefono è autonomo; un server domestico opzionale fa da replica con un protocollo di sync scritto a mano (outbox, idempotenza, conflitti per campo invece del last-write-wins) e propone gli oggetti fotografati con un modello vision locale. Evoluzione di qrinventory. Niente cloud, niente account.",
-          "An offline-first home inventory (“where’s the HDMI cable?”): nested places and containers, quantities per location, photos and QR labels. The phone works on its own; an optional home server acts as a replica through a hand-written sync protocol (outbox, idempotency, per-field conflicts instead of last-write-wins) and suggests photographed items with a local vision model. The evolution of qrinventory. No cloud, no accounts."
-        ),
-        tags: ["Flutter", "Drift", "Riverpod", "FastAPI", "SQLite", "Ollama", "Docker"],
-        color: "#43B89C",
-        link: "#",
-        caseStudy: "/projects/do-sta",
-      },
-      {
-        title: "Time to Fight",
-        desc: tr(
-          "Picchiaduro locale in una palestra d’arrampicata, da 1 a 4 giocatori: si combatte appesi alla parete gestendo stamina, corda e magnesite. La simulazione a numeri interi rende ogni partita rivedibile passo per passo. Godot 4.7, 480 test automatici.",
-          "A local fighting game in a climbing gym for 1 to 4 players: you fight hanging from the wall while managing stamina, rope and chalk. An integer-only simulation means every match can be replayed step by step. Godot 4.7, 480 automated tests."
-        ),
-        tags: ["Godot", "GDScript", "Blender", "Python"],
-        color: "#FF6584",
-        link: "#",
-        caseStudy: "/projects/time-to-fight",
-      },
-      {
-        title: "Full Studio",
-        desc: tr(
-          "Lettore di lezioni audio con codice sincronizzato: una voce sintetica spiega quattro guide full stack mentre a schermo compaiono gli esempi, con le righe di cui si parla evidenziate. Oltre 10 ore di audio generate da una pipeline Python idempotente con validatore, e un player React senza pause tra i segmenti. Sviluppato orchestrando Claude Code e Codex, con revisione e test miei.",
-          "An audio lesson player with synchronised code: a synthetic voice explains four full-stack guides while the examples appear on screen, with the lines being discussed highlighted. Over 10 hours of audio generated by an idempotent Python pipeline with a validator, and a React player with no gaps between segments. Built by orchestrating Claude Code and Codex, with my own review and testing."
-        ),
-        tags: ["React", "TypeScript", "Vite", "Shiki", "Python", "TTS", "Playwright"],
-        color: "#43B89C",
-        link: "#",
-        caseStudy: "/projects/full-studio",
-      },
-      {
-        title: "AI Lecture Studio",
-        desc: tr(
-          "Prototipo locale che trasforma documenti e appunti in videolezioni narrate. Ogni scena resta collegata alla fonte e un report mostra quali concetti sono coperti e quali no. Modelli AI e voce lavorano sul mio computer. Sviluppato in due giorni con Codex.",
-          "A local prototype that turns documents and notes into narrated video lessons. Each scene stays linked to its source and a report shows which concepts are covered and which aren’t. AI models and voice run on my own computer. Built in two days with Codex."
-        ),
-        tags: ["Python", "FastAPI", "Ollama", "React", "Remotion", "FFmpeg"],
-        color: "#43B89C",
-        link: "#",
-        caseStudy: "/projects/ai-lecture-studio",
-      },
-      {
-        title: "Blueberry",
-        desc: tr(
-          "Fork personale di Strawberry Music Player con un’interfaccia riprogettata: album, artisti e playlist, coda con priorità e due temi dai contrasti verificati. Motore audio e libreria restano quelli del progetto originale. C++ e Qt 6, non distribuito.",
-          "A personal fork of Strawberry Music Player with a redesigned interface: albums, artists and playlists, a queue with priorities and two themes with checked contrast. The audio engine and library remain the original project’s. C++ and Qt 6, not distributed."
-        ),
-        tags: ["C++", "Qt 6", "CMake", "SQLite", "Python"],
-        color: "#6C63FF",
-        link: "#",
-        caseStudy: "/projects/blueberry",
-      },
-      {
-        title: "Diario KH",
-        desc: tr(
-          "App offline per completare al 100% Kingdom Hearts Final Mix: checklist di 794 obiettivi con ricerca e filtri, inventario dei materiali e un pianificatore che risolve le dipendenze tra ricette. Riscritta da React a Flutter mantenendo compatibili i backup, con salvataggi atomici, undo e import dai salvataggi di gioco con anteprima delle differenze.",
-          "An offline app for completing Kingdom Hearts Final Mix to 100%: a checklist of 794 goals with search and filters, a materials inventory and a planner that resolves dependencies between recipes. Rewritten from React to Flutter while keeping backups compatible, with atomic saves, undo and save-file imports with a diff preview."
-        ),
-        tags: ["Flutter", "Dart", "Material 3", "React"],
-        color: "#6C63FF",
-        link: "#",
-        caseStudy: "/projects/diario-kh",
-      },
-      {
-        title: "PokéHome Organizer",
-        desc: tr(
-          "App desktop per organizzare la Living Dex di Pokémon HOME box per box, come nel gioco, con dove trovare ogni Pokémon grazie a PokéAPI. Porting di un foglio Google Sheets della community: dataset estratto da Excel con Python, cache locale delle risposte, salvataggio su file e pacchetti AppImage e .deb.",
-          "A desktop app for organising a Pokémon HOME Living Dex box by box, just like in the game, showing where to find each Pokémon via PokéAPI. A port of a community Google Sheets tracker: a dataset extracted from Excel with Python, a local response cache, file-based saves and AppImage and .deb packages."
-        ),
-        tags: ["Tauri", "React", "TypeScript", "Tailwind CSS", "PokéAPI"],
-        color: "#FF6584",
-        link: "#",
-        caseStudy: "/projects/pokehome-organizer",
-      },
       {
         title: "Security Log Analysis",
         desc: tr(
@@ -398,7 +288,7 @@ const RAW = {
     ],
 
     // Stack allineato al CV e alle overview dei progetti di ottobre 2026
-    // (Covershift, Full Studio, Diario KH). I nomi delle tecnologie non passano da tr():
+    // (tra cui Covershift). I nomi delle tecnologie non passano da tr():
     // "PostgreSQL" è "PostgreSQL" in entrambe le lingue, solo le etichette
     // dei gruppi sono tradotte.
     skills: [
@@ -545,7 +435,7 @@ const RAW = {
       title: tr("Progetti", "Projects"),
       data: tr("Analisi dei dati", "Data analysis"),
       web: tr("Applicazioni web e mobile", "Web applications"),
-      cyber: tr("Strumenti, giochi e sicurezza", "Tools & security"),
+      cyber: tr("Sicurezza informatica", "Cybersecurity"),
     },
     certsPage: {
       subtitle: tr("Formazione", "Education"),

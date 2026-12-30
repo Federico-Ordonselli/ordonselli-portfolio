@@ -946,7 +946,7 @@ export const caseStudies = [
       repo: 'https://github.com/Federico-Ordonselli/covershift',
     },
   },
-  // Manpietro, Famulus e Do sta? seguono le overview di progetto del
+  // Manpietro e Famulus seguono le overview di progetto del
   // 18 novembre 2026 (~/progetti/overviews_1811). Schermate del 23 novembre 2026.
   {
     slug: 'manpietro',
@@ -1048,56 +1048,6 @@ export const caseStudies = [
     limits: {
       it: 'Non è un motore completo delle regole né un lanciadadi: non valida point buy, multiclasse o avanzamento, e copre solo l’SRD, non i manuali completi. Niente account né sincronizzazione: i dati restano sul dispositivo.',
       en: 'It is neither a full rules engine nor a dice roller: it doesn’t validate point buy, multiclassing or levelling, and it covers only the SRD, not the full rulebooks. No accounts or sync: data stays on the device.',
-    },
-    links: {},
-  },
-  {
-    slug: 'do-sta',
-    title: 'Do sta?',
-    eyebrow: { it: 'APP MOBILE · FLUTTER + FASTAPI + AI LOCALE', en: 'MOBILE APP · FLUTTER + FASTAPI + LOCAL AI' },
-    headline: { it: 'Dove sta il cavo HDMI? Te lo dice il telefono.', en: 'Where’s the HDMI cable? Your phone knows.' },
-    intro: {
-      it: 'Do sta? è un inventario di casa offline-first. Luoghi e contenitori si annidano liberamente (casa, stanza, mobile, cassetto, scatola), ogni oggetto può stare in più posti con quantità diverse e una ricerca trova anche il percorso completo. Il telefono è autonomo; un server domestico opzionale fa da replica e riconosce gli oggetti dalle foto con un modello vision che gira in locale. Niente cloud, niente account, niente abbonamenti.',
-      en: 'Do sta? is an offline-first home inventory. Places and containers nest freely (house, room, cabinet, drawer, box), each item can be in several places with different quantities, and search also finds the full path. The phone works on its own; an optional home server acts as a replica and recognises items from photos with a vision model running locally. No cloud, no accounts, no subscriptions.',
-    },
-    facts: [
-      { label: { it: 'Architettura', en: 'Architecture' }, value: { it: 'App Flutter · server FastAPI su SQLite · worker AI separato con Ollama', en: 'Flutter app · FastAPI server on SQLite · separate AI worker with Ollama' } },
-      { label: { it: 'Stack', en: 'Stack' }, value: { it: 'Flutter · Riverpod · Drift · go_router · Python · FastAPI · Pydantic · Docker Compose · Caddy', en: 'Flutter · Riverpod · Drift · go_router · Python · FastAPI · Pydantic · Docker Compose · Caddy' } },
-      { label: { it: 'Qualità', en: 'Quality' }, value: { it: '27 test backend · 23 test app, alcuni contro il server reale con guasti di rete simulati', en: '27 backend tests · 23 app tests, some against the real server with simulated network faults' } },
-      { label: { it: 'Stato', en: 'Status' }, value: { it: 'APK di debug e server Docker funzionanti · riconoscimento provato su foto reali', en: 'Working debug APK and Docker server · recognition tested on real photos' } },
-    ],
-    problem: {
-      it: 'Ritrovare le cose in casa: «Casa › Soffitta › Mobile nero › Cassetto 1» contiene tre cavi HDMI, due USB-C e un alimentatore. Cerco “HDMI” e voglio vedere quantità, foto e percorso, e poter spostare uno solo dei tre cavi. Il tutto senza dipendere da Internet né dare i miei dati a un servizio.',
-      en: 'Finding things at home: “House › Attic › Black cabinet › Drawer 1” holds three HDMI cables, two USB-C cables and a power supply. I search “HDMI” and want to see quantity, photos and path, and be able to move just one of the three cables. All without depending on the internet or handing my data to a service.',
-    },
-    solution: {
-      it: 'Ogni schermata legge dal database locale e nessuna operazione aspetta la rete. Ogni modifica è una transazione che aggiorna le entità e accoda un’operazione di dominio in una outbox. Il motore di sync invia le operazioni al server, che assegna revisioni monotone e le registra per id: un reinvio dà lo stesso esito. Al pull, le operazioni ancora pendenti vengono riapplicate sopra lo stato del server con lo stesso reducer, così nulla di locale va perso.',
-      en: 'Every screen reads from the local database and no action waits for the network. Each change is a transaction that updates entities and queues a domain operation in an outbox. The sync engine sends operations to the server, which assigns monotonic revisions and records them by id: a resend gives the same result. On pull, pending operations are replayed on top of the server state with the same reducer, so nothing local is lost.',
-    },
-    features: [
-      { title: { it: 'Contenitori e giacenze', en: 'Containers and stock' }, text: { it: 'Gerarchia libera di luoghi; l’oggetto è separato da quanti pezzi stanno dove, con spostamento parziale “sposta 1 di 3”.', en: 'A free hierarchy of places; the item is separate from how many pieces are where, with partial moves like “move 1 of 3”.' } },
-      { title: { it: 'Foto ora, dettagli dopo', en: 'Photo now, details later' }, text: { it: 'Catture veloci da completare in seguito; foto identificate da SHA-256 con miniature generate sul telefono.', en: 'Quick captures to complete later; photos identified by SHA-256 with thumbnails generated on the phone.' } },
-      { title: { it: 'Riconoscimento con AI locale', en: 'Local AI recognition' }, text: { it: 'Un modello vision via Ollama propone nome e quantità dalla foto in circa 8 secondi; l’utente corregge e conferma.', en: 'A vision model via Ollama suggests name and quantity from the photo in about 8 seconds; the user corrects and confirms.' } },
-      { title: { it: 'QR, cestino e backup', en: 'QR, trash and backups' }, text: { it: 'Etichette QR in PDF e scanner, cestino ripristinabile, cronologia, export/import zip e modalità demo separata.', en: 'PDF QR labels and a scanner, a restorable trash, history, zip export/import and a separate demo mode.' } },
-    ],
-    shotLayout: 'phones',
-    screenshots: [
-      { src: '/projects/do-sta/drawer.webp', width: 720, height: 1218, alt: { it: 'Contenuto di Cassetto 1 con il percorso Casa › Soffitta › Mobile nero e tre oggetti con quantità modificabili.', en: 'Contents of Drawer 1 with the path House › Attic › Black cabinet and three items with editable quantities.' }, caption: { it: 'Un cassetto e il suo percorso', en: 'A drawer and its path' } },
-      { src: '/projects/do-sta/item.webp', width: 720, height: 1218, alt: { it: 'Scheda del Cavo USB-C: 5 in totale, 3 in Cassetto 1 e 2 in Scatola cavi.', en: 'USB-C cable page: 5 in total, 3 in Drawer 1 and 2 in the Cable box.' }, caption: { it: 'Lo stesso oggetto in due posti', en: 'The same item in two places' } },
-      { src: '/projects/do-sta/home.webp', width: 720, height: 1218, alt: { it: 'Schermata iniziale in modalità demo con la ricerca e il luogo principale Casa.', en: 'Home screen in demo mode with search and the top-level place House.' }, caption: { it: 'Home e ricerca', en: 'Home and search' } },
-    ],
-    screenshotNote: {
-      it: 'Schermate del 23 novembre 2026 dalla build Linux dell’app Flutter in modalità demo, con i dati di esempio dell’app.',
-      en: 'Screenshots taken on 23 November 2026 from the Linux build of the Flutter app in demo mode, with the app’s sample data.',
-    },
-    decisions: [
-      { title: { it: 'Conflitti per campo, non last-write-wins', en: 'Per-field conflicts, not last-write-wins' }, text: { it: 'C’è conflitto solo se lo stesso campo è stato cambiato da un altro dispositivo con un valore diverso; modifiche a campi diversi si fondono da sole. Ogni conflitto resta salvato e l’utente sceglie quale versione tenere.', en: 'A conflict happens only when another device changed the same field to a different value; edits to different fields merge on their own. Every conflict is stored and the user chooses which version to keep.' } },
-      { title: { it: 'L’AI propone, non scrive', en: 'The AI suggests, it doesn’t write' }, text: { it: 'Il worker non tocca il database: crea solo suggerimenti. La conferma è un’unica operazione atomica e idempotente, quindi un doppio tap o due telefoni non creano doppioni.', en: 'The worker never touches the database: it only creates suggestions. Confirmation is a single atomic, idempotent operation, so a double tap or two phones can’t create duplicates.' } },
-      { title: { it: 'Niente porte aperte', en: 'No open ports' }, text: { it: 'Il server ascolta solo in locale e si raggiunge via Tailscale o Caddy con CA interna. Pairing con codice monouso e token per dispositivo, salvati solo come hash e revocabili.', en: 'The server only listens locally and is reached via Tailscale or Caddy with an internal CA. Pairing uses a one-time code and per-device tokens, stored only as hashes and revocable.' } },
-    ],
-    limits: {
-      it: 'Un inventario per server con un solo proprietario: più telefoni sì, collaborazione familiare con permessi no. La sync parte ad app aperta, non in background; per ora esiste solo l’APK di debug e iOS è compatibile nel codice ma non compilato.',
-      en: 'One inventory per server with a single owner: several phones yes, family collaboration with permissions no. Sync runs while the app is open, not in the background; for now there is only a debug APK, and iOS is supported in code but not built.',
     },
     links: {},
   },
